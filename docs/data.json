@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:10:40.881263-07:00",
+  "last_updated": "2026-11-29T18:17:24.082714-07:00",
   "alo": [],
   "special": [
     {
@@ -11,16 +11,6 @@
       "start_time": "15:00",
       "available_spot_count": 36,
       "capacity": 36
-    },
-    {
-      "studio": "Ritual",
-      "name": "Breathwork (Community Class)",
-      "booking_start_date": "2026-11-15 19:30",
-      "location": "West End",
-      "start_date": "2026-11-29",
-      "start_time": "19:30",
-      "available_spot_count": 0,
-      "capacity": 23
     },
     {
       "studio": "Ritual",
@@ -61,16 +51,6 @@
       "start_time": "17:15",
       "available_spot_count": 32,
       "capacity": 32
-    },
-    {
-      "studio": "Spin Society",
-      "name": "CHARITY RIDE BY DONATION: IN HER CIRCLE",
-      "booking_start_date": "2026-11-19 00:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-11-29",
-      "start_time": "13:00",
-      "available_spot_count": 19,
-      "capacity": 49
     }
   ],
   "sponsored": [
@@ -101,7 +81,7 @@
       "location": "Gastown",
       "start_date": "2026-12-16",
       "start_time": "09:00",
-      "available_spot_count": 15,
+      "available_spot_count": 14,
       "capacity": 15
     },
     {
@@ -121,7 +101,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-05",
       "start_time": "15:00",
-      "available_spot_count": 20,
+      "available_spot_count": 16,
       "capacity": 36
     },
     {
@@ -131,7 +111,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-05",
       "start_time": "16:30",
-      "available_spot_count": 28,
+      "available_spot_count": 27,
       "capacity": 36
     },
     {
@@ -176,36 +156,6 @@
     },
     {
       "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-11-22 12:00",
-      "location": "Fairview",
-      "start_date": "2026-11-29",
-      "start_time": "12:00",
-      "available_spot_count": 2,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-11-22 13:00",
-      "location": "Fairview",
-      "start_date": "2026-11-29",
-      "start_time": "13:00",
-      "available_spot_count": 6,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-11-22 15:00",
-      "location": "Fairview",
-      "start_date": "2026-11-29",
-      "start_time": "15:00",
-      "available_spot_count": 10,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
       "name": "Daytime Perk New Instructor Class",
       "booking_start_date": "2026-11-23 08:00",
       "location": "Fairview",
@@ -221,7 +171,7 @@
       "location": "Fairview",
       "start_date": "2026-11-30",
       "start_time": "09:00",
-      "available_spot_count": 6,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -231,7 +181,7 @@
       "location": "Fairview",
       "start_date": "2026-11-30",
       "start_time": "10:00",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -251,7 +201,7 @@
       "location": "Fairview",
       "start_date": "2026-11-30",
       "start_time": "12:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -301,7 +251,7 @@
       "location": "Fairview",
       "start_date": "2026-12-02",
       "start_time": "11:00",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -321,7 +271,7 @@
       "location": "Fairview",
       "start_date": "2026-12-02",
       "start_time": "13:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -371,7 +321,7 @@
       "location": "4th Ave",
       "start_date": "2026-12-06",
       "start_time": "12:00",
-      "available_spot_count": 13,
+      "available_spot_count": 12,
       "capacity": 15
     },
     {
@@ -471,7 +421,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-03",
       "start_time": "07:30",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -481,7 +431,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-03",
       "start_time": "10:30",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -521,7 +471,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-11",
       "start_time": "07:30",
-      "available_spot_count": 11,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -531,7 +481,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-11",
       "start_time": "09:30",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -541,7 +491,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-11",
       "start_time": "10:30",
-      "available_spot_count": 12,
+      "available_spot_count": 11,
       "capacity": 12
     },
     {
@@ -726,32 +676,12 @@
     },
     {
       "studio": "ZenDen",
-      "name": "Reiki Infused Yin w/ Aromatherapy | Red Light",
-      "booking_start_date": "2026-11-15 19:00",
-      "location": "Vancouver",
-      "start_date": "2026-11-29",
-      "start_time": "19:00",
-      "available_spot_count": 13,
-      "capacity": 26
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Reiki Infused Sound Bath w/ Aromatherapy | Warm",
-      "booking_start_date": "2026-11-15 19:50",
-      "location": "Vancouver",
-      "start_date": "2026-11-29",
-      "start_time": "19:50",
-      "available_spot_count": 32,
-      "capacity": 38
-    },
-    {
-      "studio": "ZenDen",
       "name": "Reiki Infused Sound Bath w/ Aromatherapy | Warm",
       "booking_start_date": "2026-11-16 20:10",
       "location": "Vancouver",
       "start_date": "2026-11-30",
       "start_time": "20:10",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 38
     },
     {
@@ -761,7 +691,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-02",
       "start_time": "19:00",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 40
     },
     {
@@ -1205,14 +1135,14 @@
       "capacity": 38
     },
     {
-      "studio": "Ritual",
-      "name": "Breathwork (Community Class)",
-      "booking_start_date": "2026-11-15 19:30",
-      "location": "West End",
-      "start_date": "2026-11-29",
-      "start_time": "19:30",
-      "available_spot_count": 0,
-      "capacity": 23
+      "studio": "ZenDen",
+      "name": "Reiki Infused Sound Bath w/ Aromatherapy | Warm",
+      "booking_start_date": "2026-12-30 19:00",
+      "location": "Vancouver",
+      "start_date": "2027-01-13",
+      "start_time": "19:00",
+      "available_spot_count": 40,
+      "capacity": 40
     },
     {
       "studio": "Ritual",
@@ -1381,7 +1311,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-04",
       "start_time": "09:30",
-      "available_spot_count": 14,
+      "available_spot_count": 12,
       "capacity": 32
     },
     {
@@ -1401,7 +1331,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-05",
       "start_time": "12:30",
-      "available_spot_count": 24,
+      "available_spot_count": 20,
       "capacity": 32
     },
     {
@@ -1411,7 +1341,7 @@
       "location": "Main Street",
       "start_date": "2026-12-05",
       "start_time": "12:30",
-      "available_spot_count": 23,
+      "available_spot_count": 22,
       "capacity": 32
     },
     {
@@ -1421,7 +1351,7 @@
       "location": "Main Street",
       "start_date": "2026-12-06",
       "start_time": "11:00",
-      "available_spot_count": 29,
+      "available_spot_count": 23,
       "capacity": 32
     },
     {
@@ -1531,8 +1461,8 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-11-30",
       "start_time": "12:30",
-      "available_spot_count": 29,
-      "capacity": 48
+      "available_spot_count": 26,
+      "capacity": 46
     },
     {
       "studio": "Spin Society",
@@ -1551,7 +1481,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-01",
       "start_time": "07:15",
-      "available_spot_count": 25,
+      "available_spot_count": 23,
       "capacity": 35
     },
     {
@@ -1581,7 +1511,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-01",
       "start_time": "18:40",
-      "available_spot_count": 28,
+      "available_spot_count": 26,
       "capacity": 35
     },
     {
@@ -1591,7 +1521,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-01",
       "start_time": "18:40",
-      "available_spot_count": 32,
+      "available_spot_count": 30,
       "capacity": 49
     },
     {
@@ -1601,7 +1531,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-02",
       "start_time": "19:50",
-      "available_spot_count": 17,
+      "available_spot_count": 14,
       "capacity": 49
     },
     {
@@ -1651,7 +1581,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-03",
       "start_time": "18:40",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 49
     },
     {
@@ -1681,7 +1611,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-04",
       "start_time": "12:30",
-      "available_spot_count": 43,
+      "available_spot_count": 42,
       "capacity": 48
     },
     {
@@ -1691,7 +1621,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-04",
       "start_time": "12:30",
-      "available_spot_count": 40,
+      "available_spot_count": 41,
       "capacity": 49
     },
     {
@@ -1721,7 +1651,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-05",
       "start_time": "10:40",
-      "available_spot_count": 29,
+      "available_spot_count": 30,
       "capacity": 36
     },
     {
@@ -1741,7 +1671,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-06",
       "start_time": "09:30",
-      "available_spot_count": 45,
+      "available_spot_count": 43,
       "capacity": 49
     },
     {
@@ -1751,7 +1681,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-06",
       "start_time": "11:50",
-      "available_spot_count": 47,
+      "available_spot_count": 44,
       "capacity": 49
     },
     {
@@ -1761,7 +1691,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-06",
       "start_time": "11:50",
-      "available_spot_count": 22,
+      "available_spot_count": 16,
       "capacity": 48
     },
     {
@@ -1791,7 +1721,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-07",
       "start_time": "12:30",
-      "available_spot_count": 49,
+      "available_spot_count": 45,
       "capacity": 49
     },
     {
@@ -1801,8 +1731,18 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-07",
       "start_time": "18:40",
-      "available_spot_count": 49,
+      "available_spot_count": 43,
       "capacity": 49
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: REZZ x DEATHPACT x BOYS NOIZE",
+      "booking_start_date": "2026-11-30 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2026-12-08",
+      "start_time": "07:15",
+      "available_spot_count": 50,
+      "capacity": 50
     },
     {
       "studio": "Spin Society",
@@ -1851,6 +1791,16 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-08",
       "start_time": "18:40",
+      "available_spot_count": 49,
+      "capacity": 49
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: REZZ x DEATHPACT x BOYS NOIZE",
+      "booking_start_date": "2026-12-01 12:00",
+      "location": "BRENTWOOD",
+      "start_date": "2026-12-09",
+      "start_time": "06:00",
       "available_spot_count": 49,
       "capacity": 49
     },
