@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T09:33:44.177670-07:00",
+  "last_updated": "2026-12-05T15:49:15.384678-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2026-12-19",
       "start_time": "06:30",
-      "available_spot_count": 217,
-      "capacity": 83
+      "available_spot_count": 213,
+      "capacity": 87
     },
     {
       "studio": "Alo",
@@ -50,7 +50,7 @@
       "location": "West End",
       "start_date": "2026-12-11",
       "start_time": "14:30",
-      "available_spot_count": 19,
+      "available_spot_count": 18,
       "capacity": 25
     },
     {
@@ -60,7 +60,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-11",
       "start_time": "17:15",
-      "available_spot_count": 3,
+      "available_spot_count": 0,
       "capacity": 32
     }
   ],
@@ -142,7 +142,7 @@
       "location": "Main St",
       "start_date": "2026-12-21",
       "start_time": "08:15",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 14
     },
     {
@@ -232,7 +232,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-05",
       "start_time": "15:00",
-      "available_spot_count": 10,
+      "available_spot_count": 3,
       "capacity": 36
     },
     {
@@ -242,7 +242,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-05",
       "start_time": "16:30",
-      "available_spot_count": 13,
+      "available_spot_count": 9,
       "capacity": 36
     },
     {
@@ -297,52 +297,12 @@
     },
     {
       "studio": "Lagree Studio",
-      "name": "Full Body x LAM Beverages",
-      "booking_start_date": "2026-11-28 09:00",
-      "location": "Fairview",
-      "start_date": "2026-12-05",
-      "start_time": "09:00",
-      "available_spot_count": 1,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Full Body x LAM Beverages",
-      "booking_start_date": "2026-11-28 10:00",
-      "location": "Fairview",
-      "start_date": "2026-12-05",
-      "start_time": "10:00",
-      "available_spot_count": 2,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-11-28 12:00",
-      "location": "Fairview",
-      "start_date": "2026-12-05",
-      "start_time": "12:00",
-      "available_spot_count": 6,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-11-28 15:00",
-      "location": "Fairview",
-      "start_date": "2026-12-05",
-      "start_time": "15:00",
-      "available_spot_count": 5,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-11-28 16:00",
       "location": "Fairview",
       "start_date": "2026-12-05",
       "start_time": "16:00",
-      "available_spot_count": 8,
+      "available_spot_count": 4,
       "capacity": 12
     },
     {
@@ -352,7 +312,7 @@
       "location": "Fairview",
       "start_date": "2026-12-06",
       "start_time": "09:00",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -362,7 +322,7 @@
       "location": "Fairview",
       "start_date": "2026-12-06",
       "start_time": "12:00",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -372,7 +332,17 @@
       "location": "Fairview",
       "start_date": "2026-12-06",
       "start_time": "15:00",
-      "available_spot_count": 9,
+      "available_spot_count": 10,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-11-30 07:00",
+      "location": "Fairview",
+      "start_date": "2026-12-07",
+      "start_time": "07:00",
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -392,7 +362,7 @@
       "location": "Fairview",
       "start_date": "2026-12-12",
       "start_time": "10:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -632,7 +602,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-18",
       "start_time": "10:30",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -772,7 +742,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-05",
       "start_time": "19:15",
-      "available_spot_count": 16,
+      "available_spot_count": 13,
       "capacity": 26
     },
     {
@@ -792,7 +762,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-07",
       "start_time": "07:30",
-      "available_spot_count": 33,
+      "available_spot_count": 29,
       "capacity": 38
     },
     {
@@ -802,7 +772,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-08",
       "start_time": "07:30",
-      "available_spot_count": 34,
+      "available_spot_count": 33,
       "capacity": 38
     },
     {
@@ -812,7 +782,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-08",
       "start_time": "09:15",
-      "available_spot_count": 21,
+      "available_spot_count": 19,
       "capacity": 26
     },
     {
@@ -842,7 +812,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-09",
       "start_time": "07:30",
-      "available_spot_count": 24,
+      "available_spot_count": 23,
       "capacity": 26
     },
     {
@@ -872,7 +842,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-10",
       "start_time": "19:45",
-      "available_spot_count": 37,
+      "available_spot_count": 36,
       "capacity": 38
     },
     {
@@ -882,7 +852,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-11",
       "start_time": "17:30",
-      "available_spot_count": 36,
+      "available_spot_count": 34,
       "capacity": 38
     },
     {
@@ -902,7 +872,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-12",
       "start_time": "19:15",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 26
     },
     {
@@ -912,7 +882,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-14",
       "start_time": "09:15",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 26
     },
     {
@@ -942,7 +912,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-15",
       "start_time": "12:00",
-      "available_spot_count": 37,
+      "available_spot_count": 36,
       "capacity": 38
     },
     {
@@ -962,7 +932,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-16",
       "start_time": "09:30",
-      "available_spot_count": 37,
+      "available_spot_count": 36,
       "capacity": 38
     },
     {
@@ -972,7 +942,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-17",
       "start_time": "07:30",
-      "available_spot_count": 36,
+      "available_spot_count": 35,
       "capacity": 38
     },
     {
@@ -992,7 +962,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-18",
       "start_time": "18:45",
-      "available_spot_count": 37,
+      "available_spot_count": 36,
       "capacity": 38
     },
     {
@@ -1012,7 +982,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-22",
       "start_time": "07:30",
-      "available_spot_count": 34,
+      "available_spot_count": 33,
       "capacity": 38
     },
     {
@@ -1122,7 +1092,7 @@
       "location": "Railway",
       "start_date": "2026-12-06",
       "start_time": "10:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 18
     },
     {
@@ -1132,7 +1102,7 @@
       "location": "Railway",
       "start_date": "2026-12-07",
       "start_time": "16:00",
-      "available_spot_count": 18,
+      "available_spot_count": 17,
       "capacity": 18
     },
     {
@@ -1152,7 +1122,7 @@
       "location": "West End",
       "start_date": "2026-12-11",
       "start_time": "14:30",
-      "available_spot_count": 19,
+      "available_spot_count": 18,
       "capacity": 25
     },
     {
@@ -1177,32 +1147,12 @@
     },
     {
       "studio": "Turf",
-      "name": "Hip Hop Hits x Mat Werk",
-      "booking_start_date": "2026-11-28 12:30",
-      "location": "KITS - Vancouver",
-      "start_date": "2026-12-05",
-      "start_time": "12:30",
-      "available_spot_count": 3,
-      "capacity": 32
-    },
-    {
-      "studio": "Turf",
-      "name": "\ud83c\udf1fSPOTLIGHT\ud83c\udf1f: Meta w/ Founding Teacher Ange",
-      "booking_start_date": "2026-11-28 12:30",
-      "location": "Main Street",
-      "start_date": "2026-12-05",
-      "start_time": "12:30",
-      "available_spot_count": 9,
-      "capacity": 32
-    },
-    {
-      "studio": "Turf",
       "name": "meta + Mat Werk 60 min 2000s BANGERS \ud83d\udd7a",
       "booking_start_date": "2026-11-29 11:00",
       "location": "Main Street",
       "start_date": "2026-12-06",
       "start_time": "11:00",
-      "available_spot_count": 14,
+      "available_spot_count": 11,
       "capacity": 32
     },
     {
@@ -1212,7 +1162,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-11",
       "start_time": "17:15",
-      "available_spot_count": 3,
+      "available_spot_count": 0,
       "capacity": 32
     },
     {
@@ -1222,7 +1172,7 @@
       "location": "Main Street",
       "start_date": "2026-12-12",
       "start_time": "12:30",
-      "available_spot_count": 31,
+      "available_spot_count": 30,
       "capacity": 32
     },
     {
@@ -1257,22 +1207,12 @@
     },
     {
       "studio": "Spin Society",
-      "name": "THEME: LADY GAGA X SLAYYYTER",
-      "booking_start_date": "2026-11-27 12:00",
-      "location": "DOWNTOWN VANCOUVER",
-      "start_date": "2026-12-05",
-      "start_time": "10:40",
-      "available_spot_count": 2,
-      "capacity": 35
-    },
-    {
-      "studio": "Spin Society",
       "name": "THEME: R\u00dcF\u00dcS DU SOL X HANS ZIMMER",
       "booking_start_date": "2026-11-28 12:00",
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-06",
       "start_time": "09:30",
-      "available_spot_count": 11,
+      "available_spot_count": 6,
       "capacity": 35
     },
     {
@@ -1282,7 +1222,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-06",
       "start_time": "09:30",
-      "available_spot_count": 28,
+      "available_spot_count": 25,
       "capacity": 50
     },
     {
@@ -1292,7 +1232,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-06",
       "start_time": "11:50",
-      "available_spot_count": 28,
+      "available_spot_count": 25,
       "capacity": 50
     },
     {
@@ -1312,7 +1252,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-07",
       "start_time": "06:00",
-      "available_spot_count": 41,
+      "available_spot_count": 40,
       "capacity": 48
     },
     {
@@ -1322,7 +1262,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-07",
       "start_time": "09:45",
-      "available_spot_count": 35,
+      "available_spot_count": 36,
       "capacity": 48
     },
     {
@@ -1332,7 +1272,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-07",
       "start_time": "12:30",
-      "available_spot_count": 37,
+      "available_spot_count": 38,
       "capacity": 50
     },
     {
@@ -1342,7 +1282,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-07",
       "start_time": "18:40",
-      "available_spot_count": 26,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
@@ -1382,7 +1322,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-08",
       "start_time": "16:20",
-      "available_spot_count": 20,
+      "available_spot_count": 18,
       "capacity": 35
     },
     {
@@ -1412,7 +1352,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-09",
       "start_time": "06:00",
-      "available_spot_count": 41,
+      "available_spot_count": 40,
       "capacity": 50
     },
     {
@@ -1422,7 +1362,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-09",
       "start_time": "12:30",
-      "available_spot_count": 40,
+      "available_spot_count": 39,
       "capacity": 48
     },
     {
@@ -1442,7 +1382,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-09",
       "start_time": "17:30",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 50
     },
     {
@@ -1452,7 +1392,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-09",
       "start_time": "18:40",
-      "available_spot_count": 21,
+      "available_spot_count": 20,
       "capacity": 35
     },
     {
@@ -1462,7 +1402,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-09",
       "start_time": "19:50",
-      "available_spot_count": 27,
+      "available_spot_count": 26,
       "capacity": 50
     },
     {
@@ -1512,7 +1452,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-10",
       "start_time": "17:30",
-      "available_spot_count": 27,
+      "available_spot_count": 25,
       "capacity": 35
     },
     {
@@ -1532,7 +1472,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-10",
       "start_time": "18:40",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 50
     },
     {
@@ -1552,7 +1492,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-11",
       "start_time": "18:40",
-      "available_spot_count": 20,
+      "available_spot_count": 18,
       "capacity": 48
     },
     {
@@ -1562,7 +1502,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-12",
       "start_time": "08:20",
-      "available_spot_count": 47,
+      "available_spot_count": 42,
       "capacity": 50
     },
     {
@@ -1572,7 +1512,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-12",
       "start_time": "10:40",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 35
     },
     {
@@ -1582,7 +1522,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-13",
       "start_time": "08:20",
-      "available_spot_count": 50,
+      "available_spot_count": 48,
       "capacity": 50
     },
     {
@@ -1592,7 +1532,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-13",
       "start_time": "09:30",
-      "available_spot_count": 50,
+      "available_spot_count": 47,
       "capacity": 50
     },
     {
@@ -1602,7 +1542,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-13",
       "start_time": "10:40",
-      "available_spot_count": 42,
+      "available_spot_count": 23,
       "capacity": 48
     },
     {
