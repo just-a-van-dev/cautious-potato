@@ -199,7 +199,7 @@ FILTER_OUT = {
         "red light yin + sound bath",
         "reiki infused yin w/ aromatherapy | red light",
         "reiki infused sound bath | red light - 40 min",
-        "reiki infused sound bath w/ aromatherapy - 40 min ",
+        "reiki infused sound bath w/ aromatherapy - 40 min",
         "reiki infused sound bath w/ aromatherapy | warm",
         "reiki infused sound bath w/ scent - 40 min",
         "reiki infused sound bath w/ scent + integration",
@@ -219,6 +219,7 @@ FILTER_OUT = {
         "yin + ancient sound bath | warm",
         "yin | warm",
         "yin | red light",
+        "yin, restorative w/ aromatherapy | warm",
         "yoga nidra | red light",
     ],
 }

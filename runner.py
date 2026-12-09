@@ -15,6 +15,7 @@ studio_base_urls = {
     "Tunnel": "https://tunnelpilates.marianatek.com/api/customer/v1/classes?page_size=500&location=48718&region=48541",
     "The Third":"https://thethirdlagree.marianatek.com/api/customer/v1/classes?&page_size=500&location=48717&region=48541",
     "Lagree X": "https://lagreex.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
+    "Lagree Haus": "https://lagreehausca.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
     "ZenDen": "https://zenden.marianatek.com/api/customer/v1/classes?page_size=500&region=48541",
     "All Method Studio": "https://allstudio.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
     "Ritual": "https://ritualurbanretreat.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
