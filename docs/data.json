@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:56:00.665021-07:00",
+  "last_updated": "2026-12-15T20:40:52.085846-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2026-12-19",
       "start_time": "06:30",
-      "available_spot_count": 147,
-      "capacity": 153
+      "available_spot_count": 137,
+      "capacity": 163
     },
     {
       "studio": "Alo",
@@ -29,7 +29,7 @@
       "start_date": "2026-12-19",
       "start_time": "09:30",
       "available_spot_count": null,
-      "capacity": 91
+      "capacity": 95
     }
   ],
   "special": [
@@ -57,112 +57,22 @@
   "sponsored": [
     {
       "studio": "Lagree West",
-      "name": "Happy Hour Megaformer x Magic Scoop",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Yaletown",
-      "start_date": "2026-12-15",
-      "start_time": "05:15",
-      "available_spot_count": 17,
-      "capacity": 20
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Megaformer x Organika",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Gastown",
-      "start_date": "2026-12-15",
-      "start_time": "07:00",
-      "available_spot_count": 5,
-      "capacity": 15
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Happy Hour Megaformer x Organika",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Gastown",
-      "start_date": "2026-12-15",
-      "start_time": "08:00",
-      "available_spot_count": 9,
-      "capacity": 15
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Happy Hour Megaformer x Britney vs Tate x Organika",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Gastown",
-      "start_date": "2026-12-15",
-      "start_time": "09:00",
-      "available_spot_count": 15,
-      "capacity": 15
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Happy Hour Megaformer x Organika",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Gastown",
-      "start_date": "2026-12-15",
-      "start_time": "10:30",
-      "available_spot_count": 9,
-      "capacity": 15
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Sweat for a Cause/By Donation",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Yaletown",
-      "start_date": "2026-12-15",
-      "start_time": "13:15",
-      "available_spot_count": 15,
-      "capacity": 20
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Happy Hour Megaformer Classic x Body Energy Club",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Kitsilano",
-      "start_date": "2026-12-15",
-      "start_time": "13:15",
-      "available_spot_count": 6,
-      "capacity": 16
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Happy Hour Megaformer x Smart Sweets",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Yaletown",
-      "start_date": "2026-12-15",
-      "start_time": "14:15",
-      "available_spot_count": 15,
-      "capacity": 20
-    },
-    {
-      "studio": "Lagree West",
-      "name": "Sweat for a Cause/By Donation",
-      "booking_start_date": "2026-11-15 15:15",
-      "location": "Kitsilano",
-      "start_date": "2026-12-15",
-      "start_time": "15:15",
-      "available_spot_count": 9,
-      "capacity": 16
-    },
-    {
-      "studio": "Lagree West",
       "name": "Happy Hour Megaformer x Protein Power",
       "booking_start_date": "2026-12-09 00:00",
       "location": "Gastown",
       "start_date": "2026-12-16",
       "start_time": "08:00",
-      "available_spot_count": 8,
+      "available_spot_count": 12,
       "capacity": 15
     },
     {
       "studio": "Lagree West",
-      "name": "Sweat for a Cause/By Donation",
-      "booking_start_date": "2026-11-16 09:00",
+      "name": "Happy Hour Megaformer x Organika",
+      "booking_start_date": "2026-12-09 00:00",
       "location": "Gastown",
       "start_date": "2026-12-16",
-      "start_time": "09:00",
-      "available_spot_count": 14,
+      "start_time": "10:30",
+      "available_spot_count": 12,
       "capacity": 15
     },
     {
@@ -172,7 +82,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-16",
       "start_time": "14:30",
-      "available_spot_count": 5,
+      "available_spot_count": 6,
       "capacity": 16
     },
     {
@@ -182,7 +92,7 @@
       "location": "Gastown",
       "start_date": "2026-12-17",
       "start_time": "08:00",
-      "available_spot_count": 10,
+      "available_spot_count": 8,
       "capacity": 15
     },
     {
@@ -202,7 +112,7 @@
       "location": "Gastown",
       "start_date": "2026-12-17",
       "start_time": "10:30",
-      "available_spot_count": 7,
+      "available_spot_count": 2,
       "capacity": 15
     },
     {
@@ -222,7 +132,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-17",
       "start_time": "14:15",
-      "available_spot_count": 18,
+      "available_spot_count": 17,
       "capacity": 20
     },
     {
@@ -232,7 +142,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-17",
       "start_time": "15:15",
-      "available_spot_count": 15,
+      "available_spot_count": 10,
       "capacity": 20
     },
     {
@@ -242,7 +152,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-17",
       "start_time": "16:15",
-      "available_spot_count": 17,
+      "available_spot_count": 15,
       "capacity": 26
     },
     {
@@ -252,7 +162,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-18",
       "start_time": "11:15",
-      "available_spot_count": 9,
+      "available_spot_count": 5,
       "capacity": 20
     },
     {
@@ -272,8 +182,38 @@
       "location": "Yaletown",
       "start_date": "2026-12-18",
       "start_time": "18:15",
-      "available_spot_count": 11,
+      "available_spot_count": 12,
       "capacity": 20
+    },
+    {
+      "studio": "Lagree West",
+      "name": "Megaformer Classic x Pro-Pop",
+      "booking_start_date": "2026-12-12 00:00",
+      "location": "Gastown",
+      "start_date": "2026-12-19",
+      "start_time": "10:00",
+      "available_spot_count": 5,
+      "capacity": 15
+    },
+    {
+      "studio": "Lagree West",
+      "name": "Megaformer x Pro-Pop",
+      "booking_start_date": "2026-12-12 00:00",
+      "location": "Gastown",
+      "start_date": "2026-12-19",
+      "start_time": "11:00",
+      "available_spot_count": 6,
+      "capacity": 15
+    },
+    {
+      "studio": "Lagree West",
+      "name": "Megaformer x Pro-Pop",
+      "booking_start_date": "2026-12-12 00:00",
+      "location": "Gastown",
+      "start_date": "2026-12-19",
+      "start_time": "12:00",
+      "available_spot_count": 7,
+      "capacity": 15
     },
     {
       "studio": "Lagree West",
@@ -282,7 +222,7 @@
       "location": "Gastown",
       "start_date": "2026-12-21",
       "start_time": "07:00",
-      "available_spot_count": 12,
+      "available_spot_count": 8,
       "capacity": 15
     },
     {
@@ -312,7 +252,7 @@
       "location": "Gastown",
       "start_date": "2026-12-21",
       "start_time": "09:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 15
     },
     {
@@ -322,7 +262,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-22",
       "start_time": "16:15",
-      "available_spot_count": 17,
+      "available_spot_count": 16,
       "capacity": 20
     },
     {
@@ -332,7 +272,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-22",
       "start_time": "17:15",
-      "available_spot_count": 17,
+      "available_spot_count": 16,
       "capacity": 20
     },
     {
@@ -417,22 +357,12 @@
     },
     {
       "studio": "Jaybird",
-      "name": "The Burn - Reformer x Be. Caf\u00e9",
-      "booking_start_date": "2026-12-08 00:00",
-      "location": "Kingsway",
-      "start_date": "2026-12-15",
-      "start_time": "09:15",
-      "available_spot_count": 7,
-      "capacity": 20
-    },
-    {
-      "studio": "Jaybird",
       "name": "Sweat For A Cause | The Burn",
       "booking_start_date": "2026-12-10 00:00",
       "location": "Kingsway",
       "start_date": "2026-12-17",
       "start_time": "07:30",
-      "available_spot_count": 34,
+      "available_spot_count": 30,
       "capacity": 45
     },
     {
@@ -458,51 +388,11 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-08 07:00",
-      "location": "Fairview",
-      "start_date": "2026-12-15",
-      "start_time": "07:00",
-      "available_spot_count": 9,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-08 09:00",
-      "location": "Fairview",
-      "start_date": "2026-12-15",
-      "start_time": "09:00",
-      "available_spot_count": 9,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-08 12:00",
-      "location": "Fairview",
-      "start_date": "2026-12-15",
-      "start_time": "12:00",
-      "available_spot_count": 6,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-08 14:00",
-      "location": "Fairview",
-      "start_date": "2026-12-15",
-      "start_time": "14:00",
-      "available_spot_count": 11,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-09 07:00",
       "location": "Fairview",
       "start_date": "2026-12-16",
       "start_time": "07:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -512,7 +402,7 @@
       "location": "Fairview",
       "start_date": "2026-12-16",
       "start_time": "12:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -522,7 +412,7 @@
       "location": "Fairview",
       "start_date": "2026-12-16",
       "start_time": "13:00",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -532,7 +422,7 @@
       "location": "Fairview",
       "start_date": "2026-12-16",
       "start_time": "14:00",
-      "available_spot_count": 9,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -562,7 +452,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "11:45",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 10
     },
     {
@@ -572,7 +462,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "12:45",
-      "available_spot_count": 7,
+      "available_spot_count": 6,
       "capacity": 10
     },
     {
@@ -602,7 +492,7 @@
       "location": "4th Ave",
       "start_date": "2026-12-18",
       "start_time": "17:30",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 15
     },
     {
@@ -756,14 +646,14 @@
       "capacity": 15
     },
     {
-      "studio": "Lagree X",
-      "name": "Private Class",
-      "booking_start_date": "2026-12-08 19:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-15",
-      "start_time": "19:00",
-      "available_spot_count": 0,
-      "capacity": 12
+      "studio": "The Third",
+      "name": "instructor development - lagree full body",
+      "booking_start_date": "2027-01-15 17:30",
+      "location": "4th Ave",
+      "start_date": "2027-01-29",
+      "start_time": "17:30",
+      "available_spot_count": 15,
+      "capacity": 15
     },
     {
       "studio": "Lagree X",
@@ -813,6 +703,46 @@
       "start_date": "2026-12-21",
       "start_time": "10:30",
       "available_spot_count": 0,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "Festive Full Body \u2603\ufe0f",
+      "booking_start_date": "2026-12-16 06:30",
+      "location": "Vancouver",
+      "start_date": "2026-12-23",
+      "start_time": "06:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "Festive Full Body \u2603\ufe0f",
+      "booking_start_date": "2026-12-16 07:30",
+      "location": "Vancouver",
+      "start_date": "2026-12-23",
+      "start_time": "07:30",
+      "available_spot_count": 6,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "Festive Full Body \u2603\ufe0f",
+      "booking_start_date": "2026-12-16 09:30",
+      "location": "Vancouver",
+      "start_date": "2026-12-23",
+      "start_time": "09:30",
+      "available_spot_count": 10,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "Festive Full Body \u2603\ufe0f",
+      "booking_start_date": "2026-12-16 10:30",
+      "location": "Vancouver",
+      "start_date": "2026-12-23",
+      "start_time": "10:30",
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -937,42 +867,12 @@
     },
     {
       "studio": "ZenDen",
-      "name": "Pilates Sculpt | Hot x Taylor Swift",
-      "booking_start_date": "2026-12-01 07:30",
-      "location": "Vancouver",
-      "start_date": "2026-12-15",
-      "start_time": "07:30",
-      "available_spot_count": 31,
-      "capacity": 38
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Vinyasa Flow + Sound Bath | Hot x Insaltd",
-      "booking_start_date": "2026-12-01 12:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-15",
-      "start_time": "12:00",
-      "available_spot_count": 27,
-      "capacity": 38
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Pilates Sculpt | Red Light-Arms+Abs x Taylor Swift",
-      "booking_start_date": "2026-12-01 12:15",
-      "location": "Vancouver",
-      "start_date": "2026-12-15",
-      "start_time": "12:15",
-      "available_spot_count": 18,
-      "capacity": 26
-    },
-    {
-      "studio": "ZenDen",
       "name": "Vinyasa Flow + Sound Bath | Hot x Body Energy Club",
       "booking_start_date": "2026-12-02 09:30",
       "location": "Vancouver",
       "start_date": "2026-12-16",
       "start_time": "09:30",
-      "available_spot_count": 25,
+      "available_spot_count": 26,
       "capacity": 38
     },
     {
@@ -982,7 +882,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-17",
       "start_time": "07:30",
-      "available_spot_count": 25,
+      "available_spot_count": 27,
       "capacity": 38
     },
     {
@@ -992,7 +892,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-18",
       "start_time": "18:45",
-      "available_spot_count": 27,
+      "available_spot_count": 25,
       "capacity": 38
     },
     {
@@ -1012,7 +912,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-20",
       "start_time": "14:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 26
     },
     {
@@ -1022,7 +922,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-22",
       "start_time": "07:30",
-      "available_spot_count": 30,
+      "available_spot_count": 31,
       "capacity": 38
     },
     {
@@ -1062,7 +962,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-03",
       "start_time": "14:00",
-      "available_spot_count": 40,
+      "available_spot_count": 39,
       "capacity": 40
     },
     {
@@ -1122,7 +1022,7 @@
       "location": "Main Street",
       "start_date": "2026-12-18",
       "start_time": "09:30",
-      "available_spot_count": 22,
+      "available_spot_count": 20,
       "capacity": 32
     },
     {
@@ -1132,7 +1032,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-20",
       "start_time": "12:30",
-      "available_spot_count": 22,
+      "available_spot_count": 20,
       "capacity": 32
     },
     {
@@ -1247,52 +1147,12 @@
     },
     {
       "studio": "Spin Society",
-      "name": "THEME: KATY PERRY X DUA LIPA",
-      "booking_start_date": "2026-12-07 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-15",
-      "start_time": "06:00",
-      "available_spot_count": 44,
-      "capacity": 50
-    },
-    {
-      "studio": "Spin Society",
-      "name": "THEME: RIHANNA | CLASSICS x REMIXES",
-      "booking_start_date": "2026-12-07 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-15",
-      "start_time": "09:45",
-      "available_spot_count": 42,
-      "capacity": 50
-    },
-    {
-      "studio": "Spin Society",
-      "name": "THEME: TAYLOR SWIFT x THE CHAINSMOKERS - VOL 2",
-      "booking_start_date": "2026-12-07 12:00",
-      "location": "DOWNTOWN VANCOUVER",
-      "start_date": "2026-12-15",
-      "start_time": "12:30",
-      "available_spot_count": 28,
-      "capacity": 36
-    },
-    {
-      "studio": "Spin Society",
-      "name": "THEME: FALL OUT BOY + FRIENDS",
-      "booking_start_date": "2026-12-07 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-15",
-      "start_time": "19:50",
-      "available_spot_count": 39,
-      "capacity": 50
-    },
-    {
-      "studio": "Spin Society",
       "name": "THEME: ZEDD x ALESSO x MARTIN GARRIX",
       "booking_start_date": "2026-12-08 12:00",
       "location": "BRENTWOOD",
       "start_date": "2026-12-16",
       "start_time": "19:50",
-      "available_spot_count": 3,
+      "available_spot_count": 4,
       "capacity": 50
     },
     {
@@ -1302,7 +1162,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-17",
       "start_time": "09:45",
-      "available_spot_count": 39,
+      "available_spot_count": 40,
       "capacity": 49
     },
     {
@@ -1312,7 +1172,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-17",
       "start_time": "12:30",
-      "available_spot_count": 30,
+      "available_spot_count": 26,
       "capacity": 36
     },
     {
@@ -1322,7 +1182,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-17",
       "start_time": "17:30",
-      "available_spot_count": 38,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
@@ -1332,7 +1192,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-17",
       "start_time": "18:40",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 36
     },
     {
@@ -1342,7 +1202,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-17",
       "start_time": "18:40",
-      "available_spot_count": 6,
+      "available_spot_count": 4,
       "capacity": 50
     },
     {
@@ -1372,7 +1232,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-19",
       "start_time": "08:20",
-      "available_spot_count": 35,
+      "available_spot_count": 34,
       "capacity": 50
     },
     {
@@ -1393,7 +1253,7 @@
       "start_date": "2026-12-19",
       "start_time": "11:50",
       "available_spot_count": 0,
-      "capacity": 50
+      "capacity": 49
     },
     {
       "studio": "Spin Society",
@@ -1402,7 +1262,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-20",
       "start_time": "09:30",
-      "available_spot_count": 40,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
@@ -1412,7 +1272,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-20",
       "start_time": "10:40",
-      "available_spot_count": 37,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
@@ -1422,7 +1282,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-20",
       "start_time": "11:50",
-      "available_spot_count": 23,
+      "available_spot_count": 17,
       "capacity": 49
     },
     {
@@ -1432,7 +1292,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-21",
       "start_time": "12:30",
-      "available_spot_count": 47,
+      "available_spot_count": 42,
       "capacity": 50
     },
     {
@@ -1442,7 +1302,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-21",
       "start_time": "19:50",
-      "available_spot_count": 43,
+      "available_spot_count": 40,
       "capacity": 50
     },
     {
@@ -1452,7 +1312,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-22",
       "start_time": "09:45",
-      "available_spot_count": 48,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
@@ -1462,7 +1322,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-22",
       "start_time": "11:00",
-      "available_spot_count": 40,
+      "available_spot_count": 32,
       "capacity": 49
     },
     {
@@ -1472,7 +1332,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-22",
       "start_time": "12:30",
-      "available_spot_count": 34,
+      "available_spot_count": 29,
       "capacity": 36
     },
     {
@@ -1482,7 +1342,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-22",
       "start_time": "18:40",
-      "available_spot_count": 20,
+      "available_spot_count": 13,
       "capacity": 49
     },
     {
@@ -1492,7 +1352,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-22",
       "start_time": "18:40",
-      "available_spot_count": 36,
+      "available_spot_count": 34,
       "capacity": 36
     },
     {
@@ -1502,8 +1362,18 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-22",
       "start_time": "19:50",
-      "available_spot_count": 50,
+      "available_spot_count": 47,
       "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: ALEX\u2019S 2026 BIRTHDAY FAVES!",
+      "booking_start_date": "2026-12-15 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2026-12-23",
+      "start_time": "12:30",
+      "available_spot_count": 43,
+      "capacity": 49
     },
     {
       "studio": "Spin Society",
@@ -1512,7 +1382,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-23",
       "start_time": "16:20",
-      "available_spot_count": 48,
+      "available_spot_count": 39,
       "capacity": 49
     },
     {
@@ -1522,7 +1392,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-23",
       "start_time": "19:50",
-      "available_spot_count": 50,
+      "available_spot_count": 42,
       "capacity": 50
     },
     {
@@ -1594,6 +1464,26 @@
       "start_time": "08:20",
       "available_spot_count": 37,
       "capacity": 37
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: K-POP: 2016 x 2026",
+      "booking_start_date": "2026-12-22 12:00",
+      "location": "DOWNTOWN VANCOUVER",
+      "start_date": "2026-12-30",
+      "start_time": "10:40",
+      "available_spot_count": 37,
+      "capacity": 37
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: K-POP RAVE",
+      "booking_start_date": "2026-12-23 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2026-12-31",
+      "start_time": "08:20",
+      "available_spot_count": 50,
+      "capacity": 50
     },
     {
       "studio": "Spin Society",
