@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-19T03:59:59.063419-07:00",
+  "last_updated": "2026-12-19T08:51:24.287103-07:00",
   "alo": [
-    {
-      "studio": "Alo",
-      "name": "ALO BLOOR STREET: ALO RUNNERS CLUB",
-      "booking_start_date": "Open to book",
-      "location": "Toronto",
-      "start_date": "2026-12-19",
-      "start_time": "06:30",
-      "available_spot_count": 109,
-      "capacity": 191
-    },
-    {
-      "studio": "Alo",
-      "name": "ALO CHINOOK CENTRE: ALO RUNNERs CLUB",
-      "booking_start_date": "Open to book",
-      "location": "Calgary",
-      "start_date": "2026-12-19",
-      "start_time": "07:30",
-      "available_spot_count": null,
-      "capacity": 28
-    },
     {
       "studio": "Alo",
       "name": "ALO CF PACIFIC CENTRE: ALO RUNNERS CLUB",
@@ -29,7 +9,7 @@
       "start_date": "2026-12-19",
       "start_time": "09:30",
       "available_spot_count": null,
-      "capacity": 110
+      "capacity": 112
     }
   ],
   "special": [
@@ -152,7 +132,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "10:30",
-      "available_spot_count": 13,
+      "available_spot_count": 10,
       "capacity": 15
     },
     {
@@ -202,7 +182,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-25",
       "start_time": "10:15",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 16
     },
     {
@@ -252,7 +232,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-26",
       "start_time": "08:00",
-      "available_spot_count": 9,
+      "available_spot_count": 7,
       "capacity": 16
     },
     {
@@ -272,7 +252,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-26",
       "start_time": "10:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 20
     },
     {
@@ -282,7 +262,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-26",
       "start_time": "10:15",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 16
     },
     {
@@ -292,7 +272,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-26",
       "start_time": "11:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 20
     },
     {
@@ -398,16 +378,6 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-12 08:00",
-      "location": "Fairview",
-      "start_date": "2026-12-19",
-      "start_time": "08:00",
-      "available_spot_count": 7,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-12 12:00",
       "location": "Fairview",
       "start_date": "2026-12-19",
@@ -452,7 +422,7 @@
       "location": "Fairview",
       "start_date": "2026-12-20",
       "start_time": "09:00",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -732,7 +702,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-23",
       "start_time": "07:30",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 12
     },
     {
@@ -782,7 +752,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "09:00",
-      "available_spot_count": 9,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -1002,7 +972,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-20",
       "start_time": "12:30",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 32
     },
     {
@@ -1142,7 +1112,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-19",
       "start_time": "08:20",
-      "available_spot_count": 32,
+      "available_spot_count": 33,
       "capacity": 50
     },
     {
@@ -1152,7 +1122,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-19",
       "start_time": "09:30",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 50
     },
     {
@@ -1162,7 +1132,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-19",
       "start_time": "11:50",
-      "available_spot_count": 1,
+      "available_spot_count": 0,
       "capacity": 49
     },
     {
@@ -1172,7 +1142,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-20",
       "start_time": "09:30",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 50
     },
     {
@@ -1232,7 +1202,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-22",
       "start_time": "11:00",
-      "available_spot_count": 21,
+      "available_spot_count": 20,
       "capacity": 49
     },
     {
@@ -1282,7 +1252,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-23",
       "start_time": "12:30",
-      "available_spot_count": 12,
+      "available_spot_count": 11,
       "capacity": 49
     },
     {
@@ -1322,7 +1292,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-26",
       "start_time": "10:40",
-      "available_spot_count": 31,
+      "available_spot_count": 30,
       "capacity": 36
     },
     {
