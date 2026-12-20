@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T00:57:59.728950-07:00",
+  "last_updated": "2026-12-20T07:25:11.207405-07:00",
   "alo": [],
   "special": [
     {
@@ -211,7 +211,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-26",
       "start_time": "10:15",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 16
     },
     {
@@ -231,7 +231,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-26",
       "start_time": "12:00",
-      "available_spot_count": 9,
+      "available_spot_count": 10,
       "capacity": 20
     },
     {
@@ -251,7 +251,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "08:00",
-      "available_spot_count": 15,
+      "available_spot_count": 14,
       "capacity": 15
     },
     {
@@ -261,7 +261,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "09:00",
-      "available_spot_count": 15,
+      "available_spot_count": 14,
       "capacity": 15
     },
     {
@@ -871,7 +871,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-20",
       "start_time": "12:30",
-      "available_spot_count": 9,
+      "available_spot_count": 7,
       "capacity": 32
     },
     {
@@ -1031,7 +1031,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-20",
       "start_time": "11:50",
-      "available_spot_count": 3,
+      "available_spot_count": 5,
       "capacity": 49
     },
     {
@@ -1081,7 +1081,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-22",
       "start_time": "12:30",
-      "available_spot_count": 18,
+      "available_spot_count": 17,
       "capacity": 36
     },
     {
@@ -1111,7 +1111,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-22",
       "start_time": "19:50",
-      "available_spot_count": 43,
+      "available_spot_count": 44,
       "capacity": 50
     },
     {
@@ -1141,7 +1141,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-23",
       "start_time": "19:50",
-      "available_spot_count": 29,
+      "available_spot_count": 27,
       "capacity": 50
     },
     {
@@ -1151,7 +1151,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-26",
       "start_time": "09:30",
-      "available_spot_count": 32,
+      "available_spot_count": 29,
       "capacity": 36
     },
     {
@@ -1171,7 +1171,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "08:20",
-      "available_spot_count": 46,
+      "available_spot_count": 45,
       "capacity": 50
     },
     {
@@ -1181,7 +1181,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "09:30",
-      "available_spot_count": 41,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
