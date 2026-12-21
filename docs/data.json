@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T15:18:10.065300-07:00",
+  "last_updated": "2026-12-20T18:32:05.111878-07:00",
   "alo": [],
   "special": [
     {
@@ -31,7 +31,7 @@
       "location": "Gastown",
       "start_date": "2026-12-21",
       "start_time": "08:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 15
     },
     {
@@ -51,7 +51,7 @@
       "location": "Gastown",
       "start_date": "2026-12-21",
       "start_time": "09:00",
-      "available_spot_count": 2,
+      "available_spot_count": 4,
       "capacity": 15
     },
     {
@@ -61,7 +61,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "08:00",
-      "available_spot_count": 11,
+      "available_spot_count": 9,
       "capacity": 15
     },
     {
@@ -81,7 +81,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "10:30",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 15
     },
     {
@@ -91,7 +91,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "12:00",
-      "available_spot_count": 12,
+      "available_spot_count": 11,
       "capacity": 15
     },
     {
@@ -111,7 +111,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-22",
       "start_time": "17:15",
-      "available_spot_count": 10,
+      "available_spot_count": 7,
       "capacity": 20
     },
     {
@@ -191,7 +191,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-26",
       "start_time": "09:00",
-      "available_spot_count": 12,
+      "available_spot_count": 13,
       "capacity": 26
     },
     {
@@ -221,7 +221,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-26",
       "start_time": "11:00",
-      "available_spot_count": 2,
+      "available_spot_count": 1,
       "capacity": 20
     },
     {
@@ -317,26 +317,6 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-13 16:00",
-      "location": "Fairview",
-      "start_date": "2026-12-20",
-      "start_time": "16:00",
-      "available_spot_count": 8,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-14 07:00",
-      "location": "Fairview",
-      "start_date": "2026-12-21",
-      "start_time": "07:00",
-      "available_spot_count": 11,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-14 08:00",
       "location": "Fairview",
       "start_date": "2026-12-21",
@@ -351,7 +331,7 @@
       "location": "Fairview",
       "start_date": "2026-12-21",
       "start_time": "12:00",
-      "available_spot_count": 7,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -371,7 +351,7 @@
       "location": "Fairview",
       "start_date": "2026-12-21",
       "start_time": "18:30",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -381,7 +361,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "07:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -391,7 +371,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "13:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -731,7 +711,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-23",
       "start_time": "07:30",
-      "available_spot_count": 2,
+      "available_spot_count": 1,
       "capacity": 12
     },
     {
@@ -811,7 +791,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "08:00",
-      "available_spot_count": 12,
+      "available_spot_count": 11,
       "capacity": 12
     },
     {
@@ -873,16 +853,6 @@
       "start_time": "11:00",
       "available_spot_count": 8,
       "capacity": 12
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Living Temple Workshop - a Co-Ed Tantra Immersion",
-      "booking_start_date": "2026-10-21 14:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-20",
-      "start_time": "14:00",
-      "available_spot_count": 0,
-      "capacity": 26
     },
     {
       "studio": "ZenDen",
@@ -1001,7 +971,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-26",
       "start_time": "11:00",
-      "available_spot_count": 24,
+      "available_spot_count": 22,
       "capacity": 32
     },
     {
@@ -1011,7 +981,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-28",
       "start_time": "16:00",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 32
     },
     {
@@ -1121,7 +1091,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-21",
       "start_time": "12:30",
-      "available_spot_count": 37,
+      "available_spot_count": 38,
       "capacity": 50
     },
     {
@@ -1141,7 +1111,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-22",
       "start_time": "09:45",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 50
     },
     {
@@ -1151,7 +1121,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-22",
       "start_time": "11:00",
-      "available_spot_count": 14,
+      "available_spot_count": 13,
       "capacity": 49
     },
     {
@@ -1211,7 +1181,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-23",
       "start_time": "16:20",
-      "available_spot_count": 34,
+      "available_spot_count": 32,
       "capacity": 49
     },
     {
@@ -1221,7 +1191,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-23",
       "start_time": "19:50",
-      "available_spot_count": 23,
+      "available_spot_count": 22,
       "capacity": 50
     },
     {
@@ -1241,7 +1211,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-26",
       "start_time": "10:40",
-      "available_spot_count": 20,
+      "available_spot_count": 19,
       "capacity": 36
     },
     {
@@ -1251,7 +1221,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "08:20",
-      "available_spot_count": 43,
+      "available_spot_count": 38,
       "capacity": 50
     },
     {
@@ -1261,7 +1231,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "09:30",
-      "available_spot_count": 32,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
