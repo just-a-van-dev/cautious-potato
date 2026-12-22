@@ -19,7 +19,7 @@ studio_base_urls = {
     "ZenDen": "https://zenden.marianatek.com/api/customer/v1/classes?page_size=500&region=48541",
     "All Method Studio": "https://allstudio.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
     "Ritual": "https://ritualurbanretreat.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
-    "Hustle": "https://hustleup.marianatek.com/api/customer/v1/classes?page_size=500&location=48717&region=48541",
+    "Hustle": "https://hustleup.marianatek.com/api/customer/v1/classes?page_size=500&region=48541",
     "Turf": "https://ourturf.marianatek.com/api/customer/v1/classes?page_size=500&location=48717,48750&region=48541",
     "Spin Society": "https://spinsociety-hustle.marianatek.com/api/customer/v1/classes?page_size=500&location=48719,48718,48787&region=48541",
 }
