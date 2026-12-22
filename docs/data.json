@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T10:51:22.543075-07:00",
+  "last_updated": "2026-12-21T17:25:59.355588-07:00",
   "alo": [],
   "special": [
     {
@@ -11,6 +11,66 @@
       "start_time": "09:30",
       "available_spot_count": 75,
       "capacity": 75
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2026-12-27 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-03",
+      "start_time": "16:00",
+      "available_spot_count": 31,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2026-12-31 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-07",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-03 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-10",
+      "start_time": "16:00",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-07 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-14",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-10 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-17",
+      "start_time": "16:00",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-14 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-21",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
     }
   ],
   "sponsored": [
@@ -31,7 +91,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "09:00",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 15
     },
     {
@@ -51,7 +111,7 @@
       "location": "Gastown",
       "start_date": "2026-12-22",
       "start_time": "12:00",
-      "available_spot_count": 8,
+      "available_spot_count": 5,
       "capacity": 15
     },
     {
@@ -61,7 +121,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-22",
       "start_time": "16:15",
-      "available_spot_count": 5,
+      "available_spot_count": 3,
       "capacity": 20
     },
     {
@@ -71,7 +131,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-22",
       "start_time": "17:15",
-      "available_spot_count": 8,
+      "available_spot_count": 7,
       "capacity": 20
     },
     {
@@ -91,7 +151,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-25",
       "start_time": "10:15",
-      "available_spot_count": 3,
+      "available_spot_count": 2,
       "capacity": 16
     },
     {
@@ -101,7 +161,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-25",
       "start_time": "11:15",
-      "available_spot_count": 10,
+      "available_spot_count": 7,
       "capacity": 16
     },
     {
@@ -151,7 +211,7 @@
       "location": "Kitsilano",
       "start_date": "2026-12-26",
       "start_time": "09:00",
-      "available_spot_count": 12,
+      "available_spot_count": 13,
       "capacity": 26
     },
     {
@@ -191,7 +251,7 @@
       "location": "Yaletown",
       "start_date": "2026-12-26",
       "start_time": "12:00",
-      "available_spot_count": 7,
+      "available_spot_count": 6,
       "capacity": 20
     },
     {
@@ -211,7 +271,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "08:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 15
     },
     {
@@ -231,7 +291,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "10:30",
-      "available_spot_count": 9,
+      "available_spot_count": 7,
       "capacity": 15
     },
     {
@@ -241,7 +301,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "12:00",
-      "available_spot_count": 13,
+      "available_spot_count": 12,
       "capacity": 15
     },
     {
@@ -287,36 +347,6 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-14 12:00",
-      "location": "Fairview",
-      "start_date": "2026-12-21",
-      "start_time": "12:00",
-      "available_spot_count": 9,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-14 13:00",
-      "location": "Fairview",
-      "start_date": "2026-12-21",
-      "start_time": "13:00",
-      "available_spot_count": 7,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-14 18:30",
-      "location": "Fairview",
-      "start_date": "2026-12-21",
-      "start_time": "18:30",
-      "available_spot_count": 6,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-15 07:00",
       "location": "Fairview",
       "start_date": "2026-12-22",
@@ -331,7 +361,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "13:00",
-      "available_spot_count": 8,
+      "available_spot_count": 6,
       "capacity": 12
     },
     {
@@ -341,7 +371,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "14:00",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -351,7 +381,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "15:30",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -361,7 +391,7 @@
       "location": "Fairview",
       "start_date": "2026-12-22",
       "start_time": "16:30",
-      "available_spot_count": 11,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -381,7 +411,7 @@
       "location": "Fairview",
       "start_date": "2026-12-27",
       "start_time": "14:00",
-      "available_spot_count": 12,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -391,7 +421,7 @@
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "12:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -451,7 +481,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "12:45",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 10
     },
     {
@@ -646,22 +676,12 @@
     },
     {
       "studio": "Lagree X",
-      "name": "LagreeX x Herbaland \ud83e\uddf8\ud83c\udf6c\ud83d\udc9a",
-      "booking_start_date": "2026-12-14 10:30",
-      "location": "Vancouver",
-      "start_date": "2026-12-21",
-      "start_time": "10:30",
-      "available_spot_count": 1,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree X",
       "name": "Festive Full Body \u2603\ufe0f",
       "booking_start_date": "2026-12-16 06:30",
       "location": "Vancouver",
       "start_date": "2026-12-23",
       "start_time": "06:30",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -701,7 +721,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "07:00",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -711,7 +731,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "08:00",
-      "available_spot_count": 7,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -721,7 +741,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-24",
       "start_time": "09:00",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -821,7 +841,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-22",
       "start_time": "07:30",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 38
     },
     {
@@ -831,7 +851,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-22",
       "start_time": "18:20",
-      "available_spot_count": 30,
+      "available_spot_count": 28,
       "capacity": 38
     },
     {
@@ -861,7 +881,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-27",
       "start_time": "19:00",
-      "available_spot_count": 21,
+      "available_spot_count": 20,
       "capacity": 40
     },
     {
@@ -1036,6 +1056,86 @@
     },
     {
       "studio": "Turf",
+      "name": "Ringing In The New Rear meta + Sculpt 45 min",
+      "booking_start_date": "2026-12-25 09:30",
+      "location": "KITS - Vancouver",
+      "start_date": "2027-01-01",
+      "start_time": "09:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2026-12-27 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-03",
+      "start_time": "16:00",
+      "available_spot_count": 31,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2026-12-30 12:00",
+      "location": "Main Street",
+      "start_date": "2027-01-06",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2026-12-31 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-07",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-03 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-10",
+      "start_time": "16:00",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2027-01-06 12:00",
+      "location": "Main Street",
+      "start_date": "2027-01-13",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-07 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-14",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-10 16:00",
+      "location": "Main Street",
+      "start_date": "2027-01-17",
+      "start_time": "16:00",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
       "name": "meta 45 min *Co-teach*",
       "booking_start_date": "2027-01-11 17:15",
       "location": "KITS - Vancouver",
@@ -1055,24 +1155,44 @@
       "capacity": 32
     },
     {
-      "studio": "Spin Society",
-      "name": "THEME: MILLENNIAL MOM MIXED TAPE",
-      "booking_start_date": "2026-12-13 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-21",
-      "start_time": "12:30",
-      "available_spot_count": 36,
-      "capacity": 50
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2027-01-13 12:00",
+      "location": "Main Street",
+      "start_date": "2027-01-20",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
     },
     {
-      "studio": "Spin Society",
-      "name": "THEME: ALEXANDRIA\u2019S SPOTIFY WRAPPED",
-      "booking_start_date": "2026-12-13 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-21",
-      "start_time": "19:50",
-      "available_spot_count": 35,
-      "capacity": 50
+      "studio": "Turf",
+      "name": "COMMUNITY CLASS: RESTORE",
+      "booking_start_date": "2027-01-14 19:30",
+      "location": "Main Street",
+      "start_date": "2027-01-21",
+      "start_time": "19:30",
+      "available_spot_count": 32,
+      "capacity": 32
+    },
+    {
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2027-01-20 12:00",
+      "location": "Main Street",
+      "start_date": "2027-01-27",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
+    },
+    {
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2027-01-27 12:00",
+      "location": "Main Street",
+      "start_date": "2027-02-03",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
     },
     {
       "studio": "Spin Society",
@@ -1091,7 +1211,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-22",
       "start_time": "11:00",
-      "available_spot_count": 9,
+      "available_spot_count": 4,
       "capacity": 49
     },
     {
@@ -1101,7 +1221,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-22",
       "start_time": "12:30",
-      "available_spot_count": 16,
+      "available_spot_count": 18,
       "capacity": 36
     },
     {
@@ -1131,7 +1251,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-22",
       "start_time": "19:50",
-      "available_spot_count": 42,
+      "available_spot_count": 40,
       "capacity": 50
     },
     {
@@ -1161,7 +1281,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-23",
       "start_time": "19:50",
-      "available_spot_count": 21,
+      "available_spot_count": 18,
       "capacity": 50
     },
     {
@@ -1171,7 +1291,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-26",
       "start_time": "09:30",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 36
     },
     {
@@ -1181,7 +1301,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-26",
       "start_time": "10:40",
-      "available_spot_count": 18,
+      "available_spot_count": 17,
       "capacity": 36
     },
     {
@@ -1201,7 +1321,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "09:30",
-      "available_spot_count": 30,
+      "available_spot_count": 24,
       "capacity": 50
     },
     {
@@ -1211,7 +1331,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "11:50",
-      "available_spot_count": 43,
+      "available_spot_count": 40,
       "capacity": 50
     },
     {
@@ -1221,7 +1341,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-28",
       "start_time": "08:20",
-      "available_spot_count": 30,
+      "available_spot_count": 28,
       "capacity": 37
     },
     {
@@ -1231,7 +1351,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-29",
       "start_time": "10:40",
-      "available_spot_count": 50,
+      "available_spot_count": 46,
       "capacity": 50
     },
     {
@@ -1283,6 +1403,16 @@
       "start_time": "08:20",
       "available_spot_count": 35,
       "capacity": 35
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: BAD BUNNY, KAROL G + BURNA BOY",
+      "booking_start_date": "2026-12-25 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2027-01-02",
+      "start_time": "09:30",
+      "available_spot_count": 50,
+      "capacity": 50
     },
     {
       "studio": "Spin Society",
