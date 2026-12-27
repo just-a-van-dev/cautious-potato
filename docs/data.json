@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T19:29:39.230669-07:00",
+  "last_updated": "2026-12-27T02:23:59.851439-07:00",
   "alo": [],
   "special": [
     {
@@ -111,7 +111,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "09:00",
-      "available_spot_count": 5,
+      "available_spot_count": 6,
       "capacity": 15
     },
     {
@@ -121,7 +121,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "10:30",
-      "available_spot_count": 2,
+      "available_spot_count": 1,
       "capacity": 15
     },
     {
@@ -131,7 +131,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "12:00",
-      "available_spot_count": 5,
+      "available_spot_count": 3,
       "capacity": 15
     },
     {
@@ -171,7 +171,7 @@
       "location": "Fairview",
       "start_date": "2026-12-27",
       "start_time": "09:00",
-      "available_spot_count": 5,
+      "available_spot_count": 4,
       "capacity": 12
     },
     {
@@ -181,7 +181,7 @@
       "location": "Fairview",
       "start_date": "2026-12-27",
       "start_time": "11:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -221,7 +221,7 @@
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "08:00",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -281,7 +281,7 @@
       "location": "Fairview",
       "start_date": "2026-12-29",
       "start_time": "14:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -292,6 +292,26 @@
       "start_date": "2026-12-29",
       "start_time": "15:30",
       "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2026-12-25 10:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-01",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2026-12-25 11:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-01",
+      "start_time": "11:00",
+      "available_spot_count": 11,
       "capacity": 12
     },
     {
@@ -441,7 +461,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "08:00",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -461,7 +481,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "10:00",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -481,7 +501,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "11:00",
-      "available_spot_count": 3,
+      "available_spot_count": 2,
       "capacity": 12
     },
     {
@@ -493,6 +513,16 @@
       "start_time": "12:00",
       "available_spot_count": 11,
       "capacity": 12
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Vinyasa Flow | Warm - Happy Hour",
+      "booking_start_date": "2026-12-13 10:45",
+      "location": "Vancouver",
+      "start_date": "2026-12-27",
+      "start_time": "10:45",
+      "available_spot_count": 34,
+      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -521,7 +551,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 21,
+      "available_spot_count": 19,
       "capacity": 26
     },
     {
@@ -541,7 +571,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "20:15",
-      "available_spot_count": 27,
+      "available_spot_count": 26,
       "capacity": 38
     },
     {
@@ -681,7 +711,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-28",
       "start_time": "16:00",
-      "available_spot_count": 23,
+      "available_spot_count": 22,
       "capacity": 32
     },
     {
@@ -711,7 +741,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 19,
+      "available_spot_count": 18,
       "capacity": 24
     },
     {
@@ -731,7 +761,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 30,
+      "available_spot_count": 29,
       "capacity": 32
     },
     {
@@ -741,7 +771,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "10:45",
-      "available_spot_count": 27,
+      "available_spot_count": 26,
       "capacity": 32
     },
     {
@@ -771,7 +801,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2027-01-01",
       "start_time": "09:30",
-      "available_spot_count": 16,
+      "available_spot_count": 17,
       "capacity": 32
     },
     {
@@ -791,7 +821,7 @@
       "location": "Main Street",
       "start_date": "2027-01-04",
       "start_time": "09:30",
-      "available_spot_count": 31,
+      "available_spot_count": 30,
       "capacity": 32
     },
     {
@@ -961,7 +991,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "08:20",
-      "available_spot_count": 28,
+      "available_spot_count": 30,
       "capacity": 50
     },
     {
@@ -971,7 +1001,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "09:30",
-      "available_spot_count": 0,
+      "available_spot_count": 3,
       "capacity": 50
     },
     {
@@ -981,7 +1011,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-27",
       "start_time": "11:50",
-      "available_spot_count": 30,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
@@ -1021,7 +1051,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-30",
       "start_time": "10:40",
-      "available_spot_count": 23,
+      "available_spot_count": 22,
       "capacity": 37
     },
     {
@@ -1041,7 +1071,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 35,
+      "available_spot_count": 33,
       "capacity": 50
     },
     {
@@ -1071,7 +1101,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "10:40",
-      "available_spot_count": 31,
+      "available_spot_count": 30,
       "capacity": 35
     },
     {
@@ -1081,7 +1111,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-03",
       "start_time": "08:20",
-      "available_spot_count": 40,
+      "available_spot_count": 39,
       "capacity": 50
     },
     {
@@ -1091,7 +1121,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 48,
+      "available_spot_count": 46,
       "capacity": 50
     },
     {
@@ -1101,7 +1131,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 36,
+      "available_spot_count": 35,
       "capacity": 36
     },
     {
@@ -1156,11 +1186,11 @@
     },
     {
       "studio": "Spin Society",
-      "name": "THEME: CHAINSMOKERS X ILLENIUM X CALVIN HARRIS",
+      "name": "THEME: SWEDISH HOUSE MAFIA x THE WEEKND",
       "booking_start_date": "2026-12-30 12:00",
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-07",
-      "start_time": "06:00",
+      "start_time": "09:45",
       "available_spot_count": 37,
       "capacity": 37
     },
@@ -1173,6 +1203,66 @@
       "start_time": "12:30",
       "available_spot_count": 37,
       "capacity": 37
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: ALL K-POP",
+      "booking_start_date": "2026-12-30 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2027-01-07",
+      "start_time": "17:30",
+      "available_spot_count": 50,
+      "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: 90s + 00s THROWBACKS",
+      "booking_start_date": "2026-12-30 12:00",
+      "location": "BRENTWOOD",
+      "start_date": "2027-01-07",
+      "start_time": "17:30",
+      "available_spot_count": 50,
+      "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: FRED AGAIN.. x ODESZA",
+      "booking_start_date": "2026-12-31 12:00",
+      "location": "BRENTWOOD",
+      "start_date": "2027-01-08",
+      "start_time": "12:30",
+      "available_spot_count": 50,
+      "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: DESTINY\u2019S CHILD x SOLO CAREERS",
+      "booking_start_date": "2026-12-31 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2027-01-08",
+      "start_time": "16:20",
+      "available_spot_count": 50,
+      "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: FRED AGAIN.. x ODESZA",
+      "booking_start_date": "2026-12-31 12:00",
+      "location": "MOUNT PLEASANT",
+      "start_date": "2027-01-08",
+      "start_time": "18:40",
+      "available_spot_count": 50,
+      "capacity": 50
+    },
+    {
+      "studio": "Spin Society",
+      "name": "THEME: CALVIN HARRIS X DAVID GUETTA",
+      "booking_start_date": "2027-01-01 12:00",
+      "location": "BRENTWOOD",
+      "start_date": "2027-01-09",
+      "start_time": "08:20",
+      "available_spot_count": 50,
+      "capacity": 50
     },
     {
       "studio": "Spin Society",
