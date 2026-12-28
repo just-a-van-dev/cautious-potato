@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T17:57:41.785350-07:00",
+  "last_updated": "2026-12-28T00:59:14.390296-07:00",
   "alo": [],
   "special": [
     {
@@ -91,7 +91,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "07:00",
-      "available_spot_count": 8,
+      "available_spot_count": 11,
       "capacity": 15
     },
     {
@@ -101,7 +101,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "08:00",
-      "available_spot_count": 5,
+      "available_spot_count": 1,
       "capacity": 15
     },
     {
@@ -111,7 +111,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "09:00",
-      "available_spot_count": 7,
+      "available_spot_count": 2,
       "capacity": 15
     },
     {
@@ -121,7 +121,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "10:30",
-      "available_spot_count": 1,
+      "available_spot_count": 4,
       "capacity": 15
     },
     {
@@ -151,7 +151,7 @@
       "location": "Kingsway",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 32,
+      "available_spot_count": 26,
       "capacity": 45
     },
     {
@@ -167,21 +167,21 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-21 08:00",
+      "booking_start_date": "2026-12-21 09:00",
       "location": "Fairview",
       "start_date": "2026-12-28",
-      "start_time": "08:00",
-      "available_spot_count": 5,
+      "start_time": "09:00",
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-21 12:00",
+      "booking_start_date": "2026-12-21 10:00",
       "location": "Fairview",
       "start_date": "2026-12-28",
-      "start_time": "12:00",
-      "available_spot_count": 8,
+      "start_time": "10:00",
+      "available_spot_count": 6,
       "capacity": 12
     },
     {
@@ -191,6 +191,16 @@
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "13:00",
+      "available_spot_count": 7,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-21 15:30",
+      "location": "Fairview",
+      "start_date": "2026-12-28",
+      "start_time": "15:30",
       "available_spot_count": 7,
       "capacity": 12
     },
@@ -217,20 +227,20 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-22 13:00",
+      "booking_start_date": "2026-12-22 08:00",
       "location": "Fairview",
       "start_date": "2026-12-29",
-      "start_time": "13:00",
-      "available_spot_count": 5,
+      "start_time": "08:00",
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-22 14:00",
+      "booking_start_date": "2026-12-22 10:00",
       "location": "Fairview",
       "start_date": "2026-12-29",
-      "start_time": "14:00",
+      "start_time": "10:00",
       "available_spot_count": 6,
       "capacity": 12
     },
@@ -242,6 +252,66 @@
       "start_date": "2026-12-29",
       "start_time": "15:30",
       "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-22 16:30",
+      "location": "Fairview",
+      "start_date": "2026-12-29",
+      "start_time": "16:30",
+      "available_spot_count": 11,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-23 07:00",
+      "location": "Fairview",
+      "start_date": "2026-12-30",
+      "start_time": "07:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-23 08:00",
+      "location": "Fairview",
+      "start_date": "2026-12-30",
+      "start_time": "08:00",
+      "available_spot_count": 8,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-23 13:00",
+      "location": "Fairview",
+      "start_date": "2026-12-30",
+      "start_time": "13:00",
+      "available_spot_count": 8,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-23 14:00",
+      "location": "Fairview",
+      "start_date": "2026-12-30",
+      "start_time": "14:00",
+      "available_spot_count": 8,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "Daytime Perk Full Body",
+      "booking_start_date": "2026-12-23 17:30",
+      "location": "Fairview",
+      "start_date": "2026-12-30",
+      "start_time": "17:30",
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -285,13 +355,383 @@
       "capacity": 12
     },
     {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2026-12-30 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-06",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2026-12-30 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-06",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-02 12:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-09",
+      "start_time": "12:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-02 13:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-09",
+      "start_time": "13:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-03 09:00",
+      "location": "Fairview",
+      "start_date": "2027-01-10",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-03 10:00",
+      "location": "Fairview",
+      "start_date": "2027-01-10",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-03 11:00",
+      "location": "Fairview",
+      "start_date": "2027-01-10",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-06 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-13",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-06 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-13",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-09 12:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-16",
+      "start_time": "12:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-09 13:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-16",
+      "start_time": "13:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-10 09:00",
+      "location": "Fairview",
+      "start_date": "2027-01-17",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-10 10:00",
+      "location": "Fairview",
+      "start_date": "2027-01-17",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-10 11:00",
+      "location": "Fairview",
+      "start_date": "2027-01-17",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-13 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-20",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-13 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-20",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-16 12:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-23",
+      "start_time": "12:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-16 13:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-23",
+      "start_time": "13:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-17 09:00",
+      "location": "Fairview",
+      "start_date": "2027-01-24",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-17 10:00",
+      "location": "Fairview",
+      "start_date": "2027-01-24",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-17 11:00",
+      "location": "Fairview",
+      "start_date": "2027-01-24",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-20 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-27",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-20 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-27",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-23 12:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-30",
+      "start_time": "12:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-23 13:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-01-30",
+      "start_time": "13:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-24 09:00",
+      "location": "Fairview",
+      "start_date": "2027-01-31",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-24 10:00",
+      "location": "Fairview",
+      "start_date": "2027-01-31",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-24 11:00",
+      "location": "Fairview",
+      "start_date": "2027-01-31",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-27 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-03",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-27 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-03",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-30 12:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-06",
+      "start_time": "12:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-30 13:00",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-06",
+      "start_time": "13:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-31 09:00",
+      "location": "Fairview",
+      "start_date": "2027-02-07",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-31 10:00",
+      "location": "Fairview",
+      "start_date": "2027-02-07",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-01-31 11:00",
+      "location": "Fairview",
+      "start_date": "2027-02-07",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-02-03 16:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-10",
+      "start_time": "16:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-02-03 17:30",
+      "location": "Kerrisdale",
+      "start_date": "2027-02-10",
+      "start_time": "17:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
       "studio": "Evolution",
       "name": "Infrared Lagree - THE 2026 EDIT",
       "booking_start_date": "2026-12-24 11:45",
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "11:45",
-      "available_spot_count": 5,
+      "available_spot_count": 4,
       "capacity": 10
     },
     {
@@ -301,7 +741,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "12:45",
-      "available_spot_count": 4,
+      "available_spot_count": 2,
       "capacity": 10
     },
     {
@@ -421,7 +861,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 10,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -431,7 +871,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "08:00",
-      "available_spot_count": 4,
+      "available_spot_count": 2,
       "capacity": 12
     },
     {
@@ -441,7 +881,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "09:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -451,7 +891,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "10:00",
-      "available_spot_count": 2,
+      "available_spot_count": 1,
       "capacity": 12
     },
     {
@@ -461,7 +901,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "10:00",
-      "available_spot_count": 1,
+      "available_spot_count": 0,
       "capacity": 12
     },
     {
@@ -471,7 +911,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "11:00",
-      "available_spot_count": 1,
+      "available_spot_count": 0,
       "capacity": 12
     },
     {
@@ -491,7 +931,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 20,
+      "available_spot_count": 19,
       "capacity": 26
     },
     {
@@ -651,7 +1091,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-28",
       "start_time": "16:00",
-      "available_spot_count": 21,
+      "available_spot_count": 18,
       "capacity": 32
     },
     {
@@ -661,7 +1101,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-28",
       "start_time": "17:15",
-      "available_spot_count": 25,
+      "available_spot_count": 26,
       "capacity": 32
     },
     {
@@ -671,7 +1111,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 27,
+      "available_spot_count": 26,
       "capacity": 32
     },
     {
@@ -691,7 +1131,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "08:15",
-      "available_spot_count": 28,
+      "available_spot_count": 26,
       "capacity": 32
     },
     {
@@ -701,7 +1141,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 29,
+      "available_spot_count": 24,
       "capacity": 32
     },
     {
@@ -721,7 +1161,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "16:00",
-      "available_spot_count": 27,
+      "available_spot_count": 26,
       "capacity": 32
     },
     {
@@ -741,7 +1181,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2027-01-01",
       "start_time": "09:30",
-      "available_spot_count": 17,
+      "available_spot_count": 14,
       "capacity": 32
     },
     {
@@ -951,7 +1391,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-29",
       "start_time": "10:40",
-      "available_spot_count": 4,
+      "available_spot_count": 0,
       "capacity": 50
     },
     {
@@ -961,7 +1401,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-30",
       "start_time": "09:30",
-      "available_spot_count": 38,
+      "available_spot_count": 37,
       "capacity": 50
     },
     {
@@ -971,7 +1411,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-30",
       "start_time": "10:40",
-      "available_spot_count": 23,
+      "available_spot_count": 21,
       "capacity": 37
     },
     {
@@ -981,7 +1421,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-31",
       "start_time": "08:20",
-      "available_spot_count": 30,
+      "available_spot_count": 29,
       "capacity": 50
     },
     {
@@ -991,7 +1431,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 29,
+      "available_spot_count": 25,
       "capacity": 50
     },
     {
@@ -1001,7 +1441,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "08:20",
-      "available_spot_count": 24,
+      "available_spot_count": 22,
       "capacity": 35
     },
     {
@@ -1011,7 +1451,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-02",
       "start_time": "09:30",
-      "available_spot_count": 28,
+      "available_spot_count": 21,
       "capacity": 50
     },
     {
@@ -1031,7 +1471,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-03",
       "start_time": "08:20",
-      "available_spot_count": 31,
+      "available_spot_count": 27,
       "capacity": 50
     },
     {
@@ -1041,7 +1481,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 45,
+      "available_spot_count": 43,
       "capacity": 50
     },
     {
@@ -1051,7 +1491,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 35,
+      "available_spot_count": 32,
       "capacity": 36
     },
     {
@@ -1061,7 +1501,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-04",
       "start_time": "16:20",
-      "available_spot_count": 35,
+      "available_spot_count": 34,
       "capacity": 37
     },
     {
