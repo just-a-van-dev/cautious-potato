@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T13:59:07.866373-07:00",
+  "last_updated": "2026-12-27T17:57:41.785350-07:00",
   "alo": [],
   "special": [
     {
@@ -19,7 +19,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 31,
+      "available_spot_count": 29,
       "capacity": 32
     },
     {
@@ -91,7 +91,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "07:00",
-      "available_spot_count": 9,
+      "available_spot_count": 8,
       "capacity": 15
     },
     {
@@ -111,7 +111,7 @@
       "location": "Gastown",
       "start_date": "2026-12-28",
       "start_time": "09:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 15
     },
     {
@@ -167,41 +167,11 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-20 14:00",
-      "location": "Fairview",
-      "start_date": "2026-12-27",
-      "start_time": "14:00",
-      "available_spot_count": 0,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-20 16:00",
-      "location": "Fairview",
-      "start_date": "2026-12-27",
-      "start_time": "16:00",
-      "available_spot_count": 1,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Private Event",
-      "booking_start_date": "2026-12-20 18:30",
-      "location": "Fairview",
-      "start_date": "2026-12-27",
-      "start_time": "18:30",
-      "available_spot_count": 12,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-21 08:00",
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "08:00",
-      "available_spot_count": 9,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -211,7 +181,7 @@
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "12:00",
-      "available_spot_count": 7,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -221,7 +191,7 @@
       "location": "Fairview",
       "start_date": "2026-12-28",
       "start_time": "13:00",
-      "available_spot_count": 9,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -481,7 +451,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "10:00",
-      "available_spot_count": 4,
+      "available_spot_count": 2,
       "capacity": 12
     },
     {
@@ -516,32 +486,12 @@
     },
     {
       "studio": "ZenDen",
-      "name": "Meet, Mingle + Meditate | Ages 35-50",
-      "booking_start_date": "2026-10-28 19:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-27",
-      "start_time": "19:00",
-      "available_spot_count": 0,
-      "capacity": 26
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Meet, Mingle + Meditate | Ages 20-35",
-      "booking_start_date": "2026-10-28 19:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-27",
-      "start_time": "19:00",
-      "available_spot_count": 7,
-      "capacity": 40
-    },
-    {
-      "studio": "ZenDen",
       "name": "Yin + New Year Meditation | Red Light",
       "booking_start_date": "2026-12-15 20:00",
       "location": "Vancouver",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 19,
+      "available_spot_count": 20,
       "capacity": 26
     },
     {
@@ -561,7 +511,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "20:15",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 38
     },
     {
@@ -571,7 +521,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-03",
       "start_time": "14:00",
-      "available_spot_count": 30,
+      "available_spot_count": 28,
       "capacity": 40
     },
     {
@@ -711,7 +661,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-28",
       "start_time": "17:15",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 32
     },
     {
@@ -741,7 +691,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "08:15",
-      "available_spot_count": 29,
+      "available_spot_count": 28,
       "capacity": 32
     },
     {
@@ -761,7 +711,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "10:45",
-      "available_spot_count": 26,
+      "available_spot_count": 24,
       "capacity": 32
     },
     {
@@ -801,7 +751,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 31,
+      "available_spot_count": 29,
       "capacity": 32
     },
     {
@@ -975,6 +925,16 @@
       "capacity": 24
     },
     {
+      "studio": "Turf",
+      "name": "LIFT with Taren",
+      "booking_start_date": "2027-02-03 12:00",
+      "location": "Main Street",
+      "start_date": "2027-02-10",
+      "start_time": "12:00",
+      "available_spot_count": 24,
+      "capacity": 24
+    },
+    {
       "studio": "Spin Society",
       "name": "THEME: YOUR FAVOURITE SONGS REMIXED",
       "booking_start_date": "2026-12-20 12:00",
@@ -991,7 +951,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-29",
       "start_time": "10:40",
-      "available_spot_count": 9,
+      "available_spot_count": 4,
       "capacity": 50
     },
     {
@@ -1011,7 +971,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2026-12-30",
       "start_time": "10:40",
-      "available_spot_count": 22,
+      "available_spot_count": 23,
       "capacity": 37
     },
     {
@@ -1021,7 +981,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-31",
       "start_time": "08:20",
-      "available_spot_count": 32,
+      "available_spot_count": 30,
       "capacity": 50
     },
     {
@@ -1031,7 +991,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 30,
+      "available_spot_count": 29,
       "capacity": 50
     },
     {
@@ -1051,7 +1011,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-02",
       "start_time": "09:30",
-      "available_spot_count": 30,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
@@ -1071,7 +1031,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-03",
       "start_time": "08:20",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 50
     },
     {
