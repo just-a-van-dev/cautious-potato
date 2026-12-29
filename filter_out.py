@@ -143,6 +143,8 @@ FILTER_OUT = {
         "pilates | sculpt (warm)",
         "pilates | slow burn",
         "sound journey | tea + journaling",
+        "strength | balance + core (heated)",
+        "strength | balance + core (warm)",
         "yoga | candlelight yin + sound (warm)",
         "yoga | flow (warm)",
         "yoga | flow + breath (warm)",
