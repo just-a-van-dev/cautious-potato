@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T10:55:22.707117-07:00",
+  "last_updated": "2026-12-29T16:29:02.167244-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2027-01-16",
       "start_time": "06:30",
-      "available_spot_count": 294,
-      "capacity": 6
+      "available_spot_count": 291,
+      "capacity": 9
     },
     {
       "studio": "Alo",
@@ -39,7 +39,7 @@
       "start_date": "2027-01-16",
       "start_time": "09:30",
       "available_spot_count": null,
-      "capacity": 0
+      "capacity": 2
     }
   ],
   "special": [
@@ -60,7 +60,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 32
     },
     {
@@ -142,7 +142,7 @@
       "location": "Kingsway",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 27,
+      "available_spot_count": 24,
       "capacity": 45
     },
     {
@@ -156,13 +156,23 @@
       "capacity": 36
     },
     {
+      "studio": "Jaybird",
+      "name": "The Burn x Left On Friday",
+      "booking_start_date": "2027-01-01 00:00",
+      "location": "Kingsway",
+      "start_date": "2027-01-08",
+      "start_time": "10:00",
+      "available_spot_count": 45,
+      "capacity": 45
+    },
+    {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-22 16:30",
       "location": "Fairview",
       "start_date": "2026-12-29",
       "start_time": "16:30",
-      "available_spot_count": 10,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -192,7 +202,7 @@
       "location": "Fairview",
       "start_date": "2026-12-30",
       "start_time": "13:00",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -212,7 +222,7 @@
       "location": "Fairview",
       "start_date": "2026-12-30",
       "start_time": "17:30",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -592,7 +602,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "11:45",
-      "available_spot_count": 2,
+      "available_spot_count": 1,
       "capacity": 10
     },
     {
@@ -602,7 +612,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "12:45",
-      "available_spot_count": 4,
+      "available_spot_count": 3,
       "capacity": 10
     },
     {
@@ -742,7 +752,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "09:00",
-      "available_spot_count": 3,
+      "available_spot_count": 0,
       "capacity": 12
     },
     {
@@ -782,18 +792,8 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "12:00",
-      "available_spot_count": 6,
+      "available_spot_count": 5,
       "capacity": 12
-    },
-    {
-      "studio": "ZenDen",
-      "name": "Vinyasa Flow + New Year Meditation | Hot",
-      "booking_start_date": "2026-12-15 12:00",
-      "location": "Vancouver",
-      "start_date": "2026-12-29",
-      "start_time": "12:00",
-      "available_spot_count": 30,
-      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -802,8 +802,18 @@
       "location": "Vancouver",
       "start_date": "2026-12-29",
       "start_time": "20:00",
-      "available_spot_count": 14,
+      "available_spot_count": 12,
       "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Vinyasa Flow + New Year Meditation | Hot",
+      "booking_start_date": "2026-12-16 12:00",
+      "location": "Vancouver",
+      "start_date": "2026-12-30",
+      "start_time": "12:00",
+      "available_spot_count": 33,
+      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -822,7 +832,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "10:00",
-      "available_spot_count": 32,
+      "available_spot_count": 30,
       "capacity": 38
     },
     {
@@ -832,7 +842,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "20:15",
-      "available_spot_count": 20,
+      "available_spot_count": 21,
       "capacity": 38
     },
     {
@@ -857,6 +867,36 @@
     },
     {
       "studio": "ZenDen",
+      "name": "Vinyasa Flow | Hot - Reiki Infused",
+      "booking_start_date": "2026-12-25 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-08",
+      "start_time": "10:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Yin w/ Aromatherapy | Red Light - Happy Hour",
+      "booking_start_date": "2026-12-26 19:15",
+      "location": "Vancouver",
+      "start_date": "2027-01-09",
+      "start_time": "19:15",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2026-12-27 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-01-10",
+      "start_time": "10:45",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
       "name": "The Living Temple - for Women",
       "booking_start_date": "2026-11-11 14:00",
       "location": "Vancouver",
@@ -872,6 +912,36 @@
       "location": "Vancouver",
       "start_date": "2027-01-11",
       "start_time": "09:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Vinyasa Flow | Hot - Reiki Infused",
+      "booking_start_date": "2027-01-01 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-15",
+      "start_time": "10:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Yin w/ Aromatherapy | Red Light - Happy Hour",
+      "booking_start_date": "2027-01-02 19:15",
+      "location": "Vancouver",
+      "start_date": "2027-01-16",
+      "start_time": "19:15",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2027-01-03 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-01-17",
+      "start_time": "10:45",
       "available_spot_count": 38,
       "capacity": 38
     },
@@ -897,6 +967,16 @@
     },
     {
       "studio": "ZenDen",
+      "name": "Vinyasa Flow | Hot - Reiki Infused",
+      "booking_start_date": "2027-01-08 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-22",
+      "start_time": "10:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
       "name": "Full Moon Sound Bath | Red Light",
       "booking_start_date": "2027-01-08 19:00",
       "location": "Vancouver",
@@ -904,6 +984,26 @@
       "start_time": "19:00",
       "available_spot_count": 26,
       "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Yin w/ Aromatherapy | Red Light - Happy Hour",
+      "booking_start_date": "2027-01-09 19:15",
+      "location": "Vancouver",
+      "start_date": "2027-01-23",
+      "start_time": "19:15",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2027-01-10 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-01-24",
+      "start_time": "10:45",
+      "available_spot_count": 38,
+      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -927,6 +1027,36 @@
     },
     {
       "studio": "ZenDen",
+      "name": "Vinyasa Flow | Hot - Reiki Infused",
+      "booking_start_date": "2027-01-15 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-29",
+      "start_time": "10:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Yin w/ Aromatherapy | Red Light - Happy Hour",
+      "booking_start_date": "2027-01-16 19:15",
+      "location": "Vancouver",
+      "start_date": "2027-01-30",
+      "start_time": "19:15",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2027-01-17 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-01-31",
+      "start_time": "10:45",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
       "name": "Vinyasa | Hot - Happy Hour",
       "booking_start_date": "2027-01-18 09:30",
       "location": "Vancouver",
@@ -937,11 +1067,51 @@
     },
     {
       "studio": "ZenDen",
+      "name": "Vinyasa Flow | Hot - Reiki Infused",
+      "booking_start_date": "2027-01-22 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-02-05",
+      "start_time": "10:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Power Yoga | Warm - Happy Hour",
+      "booking_start_date": "2027-01-23 12:30",
+      "location": "Vancouver",
+      "start_date": "2027-02-06",
+      "start_time": "12:30",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
       "name": "New Moon Manifestation Sound Bath | Warm",
       "booking_start_date": "2027-01-23 19:00",
       "location": "Vancouver",
       "start_date": "2027-02-06",
       "start_time": "19:00",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Yin w/ Aromatherapy | Red Light - Happy Hour",
+      "booking_start_date": "2027-01-23 19:15",
+      "location": "Vancouver",
+      "start_date": "2027-02-06",
+      "start_time": "19:15",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2027-01-24 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-02-07",
+      "start_time": "10:45",
       "available_spot_count": 38,
       "capacity": 38
     },
@@ -992,7 +1162,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "08:15",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 32
     },
     {
@@ -1022,7 +1192,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "16:00",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 32
     },
     {
@@ -1052,7 +1222,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 32
     },
     {
@@ -1238,21 +1408,11 @@
     {
       "studio": "Spin Society",
       "name": "THEME: BRITNEY SPEARS x JT",
-      "booking_start_date": "2026-12-21 12:00",
-      "location": "MOUNT PLEASANT",
-      "start_date": "2026-12-29",
-      "start_time": "10:40",
-      "available_spot_count": 2,
-      "capacity": 49
-    },
-    {
-      "studio": "Spin Society",
-      "name": "THEME: BRITNEY SPEARS x JT",
       "booking_start_date": "2026-12-22 12:00",
       "location": "BRENTWOOD",
       "start_date": "2026-12-30",
       "start_time": "09:30",
-      "available_spot_count": 34,
+      "available_spot_count": 32,
       "capacity": 50
     },
     {
@@ -1272,7 +1432,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-31",
       "start_time": "08:20",
-      "available_spot_count": 26,
+      "available_spot_count": 24,
       "capacity": 50
     },
     {
@@ -1282,7 +1442,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 19,
+      "available_spot_count": 17,
       "capacity": 50
     },
     {
@@ -1292,7 +1452,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "08:20",
-      "available_spot_count": 20,
+      "available_spot_count": 19,
       "capacity": 35
     },
     {
@@ -1302,7 +1462,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-02",
       "start_time": "09:30",
-      "available_spot_count": 6,
+      "available_spot_count": 3,
       "capacity": 49
     },
     {
@@ -1312,7 +1472,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "10:40",
-      "available_spot_count": 24,
+      "available_spot_count": 23,
       "capacity": 35
     },
     {
@@ -1332,7 +1492,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 35,
+      "available_spot_count": 34,
       "capacity": 50
     },
     {
@@ -1342,7 +1502,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 20,
+      "available_spot_count": 19,
       "capacity": 36
     },
     {
@@ -1352,7 +1512,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-04",
       "start_time": "16:20",
-      "available_spot_count": 31,
+      "available_spot_count": 30,
       "capacity": 37
     },
     {
@@ -1372,7 +1532,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-05",
       "start_time": "09:45",
-      "available_spot_count": 47,
+      "available_spot_count": 46,
       "capacity": 50
     },
     {
@@ -1392,7 +1552,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-05",
       "start_time": "12:30",
-      "available_spot_count": 35,
+      "available_spot_count": 34,
       "capacity": 37
     },
     {
