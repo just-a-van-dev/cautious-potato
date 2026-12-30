@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T04:15:56.454448-07:00",
+  "last_updated": "2026-12-30T11:41:49.980032-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2027-01-16",
       "start_time": "06:30",
-      "available_spot_count": 287,
-      "capacity": 13
+      "available_spot_count": 286,
+      "capacity": 14
     },
     {
       "studio": "Alo",
@@ -127,16 +127,6 @@
   "sponsored": [
     {
       "studio": "Lagree West",
-      "name": "Megaformer x Grip Socks",
-      "booking_start_date": "2026-12-23 00:00",
-      "location": "Gastown",
-      "start_date": "2026-12-30",
-      "start_time": "09:00",
-      "available_spot_count": 0,
-      "capacity": 15
-    },
-    {
-      "studio": "Lagree West",
       "name": "Sweat for a Cause/By Donation",
       "booking_start_date": "2026-12-15 13:15",
       "location": "Kitsilano",
@@ -178,31 +168,11 @@
     {
       "studio": "Lagree Studio",
       "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-23 08:00",
-      "location": "Fairview",
-      "start_date": "2026-12-30",
-      "start_time": "08:00",
-      "available_spot_count": 8,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-23 09:00",
-      "location": "Fairview",
-      "start_date": "2026-12-30",
-      "start_time": "09:00",
-      "available_spot_count": 9,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
       "booking_start_date": "2026-12-23 13:00",
       "location": "Fairview",
       "start_date": "2026-12-30",
       "start_time": "13:00",
-      "available_spot_count": 8,
+      "available_spot_count": 4,
       "capacity": 12
     },
     {
@@ -212,7 +182,7 @@
       "location": "Fairview",
       "start_date": "2026-12-30",
       "start_time": "14:00",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -223,16 +193,6 @@
       "start_date": "2026-12-30",
       "start_time": "17:30",
       "available_spot_count": 8,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-24 06:00",
-      "location": "Fairview",
-      "start_date": "2026-12-31",
-      "start_time": "06:00",
-      "available_spot_count": 12,
       "capacity": 12
     },
     {
@@ -252,7 +212,7 @@
       "location": "Fairview",
       "start_date": "2026-12-31",
       "start_time": "11:00",
-      "available_spot_count": 7,
+      "available_spot_count": 5,
       "capacity": 12
     },
     {
@@ -263,16 +223,6 @@
       "start_date": "2026-12-31",
       "start_time": "16:30",
       "available_spot_count": 10,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "New Instructor Class",
-      "booking_start_date": "2026-12-25 10:00",
-      "location": "Kerrisdale",
-      "start_date": "2027-01-01",
-      "start_time": "10:00",
-      "available_spot_count": 11,
       "capacity": 12
     },
     {
@@ -962,7 +912,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 5,
+      "available_spot_count": 1,
       "capacity": 12
     },
     {
@@ -1022,7 +972,87 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "12:00",
-      "available_spot_count": 5,
+      "available_spot_count": 4,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "\ud83e\udea9 CALVIN HARRIS: THE MEGA BURN",
+      "booking_start_date": "2027-01-11 06:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-18",
+      "start_time": "06:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "\ud83e\udea9 CALVIN HARRIS: THE MEGA BURN",
+      "booking_start_date": "2027-01-11 07:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-18",
+      "start_time": "07:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "\ud83e\udea9 CALVIN HARRIS: THE MEGA BURN",
+      "booking_start_date": "2027-01-11 09:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-18",
+      "start_time": "09:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "\ud83e\udea9 CALVIN HARRIS: THE MEGA BURN",
+      "booking_start_date": "2027-01-11 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-18",
+      "start_time": "10:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "TIMBERLAKE TAKEOVER \ud83c\udfa4",
+      "booking_start_date": "2027-01-20 06:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-27",
+      "start_time": "06:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "TIMBERLAKE TAKEOVER \ud83c\udfa4",
+      "booking_start_date": "2027-01-20 07:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-27",
+      "start_time": "07:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "TIMBERLAKE TAKEOVER \ud83c\udfa4",
+      "booking_start_date": "2027-01-20 09:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-27",
+      "start_time": "09:30",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree X",
+      "name": "TIMBERLAKE TAKEOVER \ud83c\udfa4",
+      "booking_start_date": "2027-01-20 10:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-27",
+      "start_time": "10:30",
+      "available_spot_count": 12,
       "capacity": 12
     },
     {
@@ -1032,7 +1062,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-30",
       "start_time": "20:15",
-      "available_spot_count": 35,
+      "available_spot_count": 34,
       "capacity": 38
     },
     {
@@ -1042,7 +1072,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "10:00",
-      "available_spot_count": 28,
+      "available_spot_count": 26,
       "capacity": 38
     },
     {
@@ -1356,6 +1386,16 @@
       "capacity": 38
     },
     {
+      "studio": "Ritual",
+      "name": "Mini Retreat | Self Lymphatic Massage + Sound",
+      "booking_start_date": "2026-10-12 14:00",
+      "location": "West End",
+      "start_date": "2027-01-10",
+      "start_time": "14:00",
+      "available_spot_count": 23,
+      "capacity": 23
+    },
+    {
       "studio": "Hustle",
       "name": "MOBILITY + STRETCH",
       "booking_start_date": "2026-12-30 20:00",
@@ -1432,7 +1472,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 11,
+      "available_spot_count": 12,
       "capacity": 24
     },
     {
@@ -1442,7 +1482,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "08:15",
-      "available_spot_count": 21,
+      "available_spot_count": 20,
       "capacity": 32
     },
     {
@@ -1462,7 +1502,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "10:45",
-      "available_spot_count": 14,
+      "available_spot_count": 11,
       "capacity": 32
     },
     {
@@ -1472,7 +1512,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "16:00",
-      "available_spot_count": 23,
+      "available_spot_count": 24,
       "capacity": 32
     },
     {
@@ -1492,7 +1532,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2027-01-01",
       "start_time": "09:30",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 32
     },
     {
@@ -1512,7 +1552,7 @@
       "location": "Main Street",
       "start_date": "2027-01-04",
       "start_time": "09:30",
-      "available_spot_count": 22,
+      "available_spot_count": 23,
       "capacity": 32
     },
     {
@@ -1687,26 +1727,6 @@
     },
     {
       "studio": "Spin Society",
-      "name": "THEME: BRITNEY SPEARS x JT",
-      "booking_start_date": "2026-12-22 12:00",
-      "location": "BRENTWOOD",
-      "start_date": "2026-12-30",
-      "start_time": "09:30",
-      "available_spot_count": 34,
-      "capacity": 50
-    },
-    {
-      "studio": "Spin Society",
-      "name": "THEME: K-POP: 2016 x 2026",
-      "booking_start_date": "2026-12-22 12:00",
-      "location": "DOWNTOWN VANCOUVER",
-      "start_date": "2026-12-30",
-      "start_time": "10:40",
-      "available_spot_count": 17,
-      "capacity": 37
-    },
-    {
-      "studio": "Spin Society",
       "name": "THEME: K-POP RAVE",
       "booking_start_date": "2026-12-23 12:00",
       "location": "MOUNT PLEASANT",
@@ -1722,7 +1742,7 @@
       "location": "BRENTWOOD",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 14,
+      "available_spot_count": 10,
       "capacity": 50
     },
     {
@@ -1772,7 +1792,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 50
     },
     {
@@ -1782,8 +1802,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 16,
-      "capacity": 36
+      "available_spot_count": 12,
+      "capacity": 35
     },
     {
       "studio": "Spin Society",
@@ -1792,8 +1812,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-04",
       "start_time": "16:20",
-      "available_spot_count": 28,
-      "capacity": 37
+      "available_spot_count": 27,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1812,7 +1832,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-05",
       "start_time": "09:45",
-      "available_spot_count": 44,
+      "available_spot_count": 43,
       "capacity": 50
     },
     {
@@ -1822,8 +1842,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-05",
       "start_time": "09:45",
-      "available_spot_count": 34,
-      "capacity": 37
+      "available_spot_count": 33,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1832,8 +1852,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-05",
       "start_time": "12:30",
-      "available_spot_count": 34,
-      "capacity": 37
+      "available_spot_count": 33,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1842,8 +1862,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-07",
       "start_time": "09:45",
-      "available_spot_count": 36,
-      "capacity": 37
+      "available_spot_count": 35,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1852,8 +1872,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-07",
       "start_time": "12:30",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1962,8 +1982,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-11",
       "start_time": "16:20",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1972,8 +1992,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-11",
       "start_time": "17:30",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -1992,8 +2012,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-12",
       "start_time": "07:15",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -2002,8 +2022,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-12",
       "start_time": "12:30",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     },
     {
       "studio": "Spin Society",
@@ -2022,8 +2042,8 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-14",
       "start_time": "12:30",
-      "available_spot_count": 37,
-      "capacity": 37
+      "available_spot_count": 36,
+      "capacity": 36
     }
   ]
 }
