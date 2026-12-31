@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:04:54.118787-07:00",
+  "last_updated": "2026-12-31T07:21:42.387154-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -29,7 +29,7 @@
       "start_date": "2027-01-16",
       "start_time": "09:30",
       "available_spot_count": null,
-      "capacity": 2
+      "capacity": 3
     }
   ],
   "special": [
@@ -50,7 +50,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 32
     },
     {
@@ -122,7 +122,7 @@
       "location": "Kitsilano",
       "start_date": "2027-01-14",
       "start_time": "13:15",
-      "available_spot_count": 15,
+      "available_spot_count": 14,
       "capacity": 16
     },
     {
@@ -142,7 +142,7 @@
       "location": "Main St",
       "start_date": "2027-01-20",
       "start_time": "20:15",
-      "available_spot_count": 14,
+      "available_spot_count": 13,
       "capacity": 14
     },
     {
@@ -172,7 +172,7 @@
       "location": "Fairview",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 10,
+      "available_spot_count": 8,
       "capacity": 12
     },
     {
@@ -202,7 +202,7 @@
       "location": "Fairview",
       "start_date": "2026-12-31",
       "start_time": "16:30",
-      "available_spot_count": 11,
+      "available_spot_count": 10,
       "capacity": 12
     },
     {
@@ -792,7 +792,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "11:45",
-      "available_spot_count": 0,
+      "available_spot_count": 1,
       "capacity": 10
     },
     {
@@ -802,7 +802,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "12:45",
-      "available_spot_count": 0,
+      "available_spot_count": 1,
       "capacity": 10
     },
     {
@@ -932,7 +932,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 1,
+      "available_spot_count": 2,
       "capacity": 12
     },
     {
@@ -942,7 +942,7 @@
       "location": "Vancouver",
       "start_date": "2026-12-31",
       "start_time": "08:00",
-      "available_spot_count": 1,
+      "available_spot_count": 0,
       "capacity": 12
     },
     {
@@ -992,7 +992,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "12:00",
-      "available_spot_count": 2,
+      "available_spot_count": 3,
       "capacity": 12
     },
     {
@@ -1092,7 +1092,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "20:15",
-      "available_spot_count": 10,
+      "available_spot_count": 6,
       "capacity": 38
     },
     {
@@ -1112,7 +1112,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-07",
       "start_time": "11:45",
-      "available_spot_count": 37,
+      "available_spot_count": 36,
       "capacity": 38
     },
     {
@@ -1472,7 +1472,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "07:00",
-      "available_spot_count": 25,
+      "available_spot_count": 23,
       "capacity": 32
     },
     {
@@ -1492,7 +1492,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "08:15",
-      "available_spot_count": 21,
+      "available_spot_count": 20,
       "capacity": 32
     },
     {
@@ -1502,7 +1502,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "09:30",
-      "available_spot_count": 5,
+      "available_spot_count": 4,
       "capacity": 32
     },
     {
@@ -1512,7 +1512,7 @@
       "location": "Main Street",
       "start_date": "2026-12-31",
       "start_time": "10:45",
-      "available_spot_count": 10,
+      "available_spot_count": 9,
       "capacity": 32
     },
     {
@@ -1522,7 +1522,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2026-12-31",
       "start_time": "16:00",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 32
     },
     {
@@ -1552,7 +1552,7 @@
       "location": "Main Street",
       "start_date": "2027-01-03",
       "start_time": "16:00",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 32
     },
     {
@@ -1742,7 +1742,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2026-12-31",
       "start_time": "08:20",
-      "available_spot_count": 26,
+      "available_spot_count": 25,
       "capacity": 49
     },
     {
@@ -1762,7 +1762,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "08:20",
-      "available_spot_count": 19,
+      "available_spot_count": 18,
       "capacity": 35
     },
     {
@@ -1802,7 +1802,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 29,
+      "available_spot_count": 27,
       "capacity": 50
     },
     {
@@ -1822,7 +1822,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-04",
       "start_time": "16:20",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 36
     },
     {
@@ -1842,7 +1842,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-05",
       "start_time": "09:45",
-      "available_spot_count": 43,
+      "available_spot_count": 44,
       "capacity": 50
     },
     {
@@ -1862,7 +1862,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-05",
       "start_time": "12:30",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 36
     },
     {
