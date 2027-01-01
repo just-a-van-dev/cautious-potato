@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T14:01:20.364263-07:00",
+  "last_updated": "2026-12-31T18:52:52.374493-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2027-01-16",
       "start_time": "06:30",
-      "available_spot_count": 279,
-      "capacity": 21
+      "available_spot_count": 278,
+      "capacity": 22
     },
     {
       "studio": "Alo",
@@ -29,7 +29,7 @@
       "start_date": "2027-01-16",
       "start_time": "09:30",
       "available_spot_count": null,
-      "capacity": 3
+      "capacity": 4
     }
   ],
   "special": [
@@ -157,26 +157,6 @@
     },
     {
       "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-24 15:30",
-      "location": "Fairview",
-      "start_date": "2026-12-31",
-      "start_time": "15:30",
-      "available_spot_count": 5,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-24 16:30",
-      "location": "Fairview",
-      "start_date": "2026-12-31",
-      "start_time": "16:30",
-      "available_spot_count": 11,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
       "name": "New Instructor Class",
       "booking_start_date": "2026-12-25 11:00",
       "location": "Kerrisdale",
@@ -192,7 +172,7 @@
       "location": "Fairview",
       "start_date": "2027-01-01",
       "start_time": "12:00",
-      "available_spot_count": 6,
+      "available_spot_count": 7,
       "capacity": 12
     },
     {
@@ -202,7 +182,7 @@
       "location": "Fairview",
       "start_date": "2027-01-01",
       "start_time": "13:00",
-      "available_spot_count": 8,
+      "available_spot_count": 9,
       "capacity": 12
     },
     {
@@ -252,7 +232,7 @@
       "location": "Fairview",
       "start_date": "2027-01-07",
       "start_time": "06:00",
-      "available_spot_count": 12,
+      "available_spot_count": 11,
       "capacity": 12
     },
     {
@@ -756,6 +736,36 @@
       "capacity": 12
     },
     {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-02-07 09:00",
+      "location": "Fairview",
+      "start_date": "2027-02-14",
+      "start_time": "09:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-02-07 10:00",
+      "location": "Fairview",
+      "start_date": "2027-02-14",
+      "start_time": "10:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
+      "studio": "Lagree Studio",
+      "name": "New Instructor Class",
+      "booking_start_date": "2027-02-07 11:00",
+      "location": "Fairview",
+      "start_date": "2027-02-14",
+      "start_time": "11:00",
+      "available_spot_count": 12,
+      "capacity": 12
+    },
+    {
       "studio": "The Third",
       "name": "instructor development - lagree full body",
       "booking_start_date": "2026-12-25 17:30",
@@ -987,13 +997,23 @@
     },
     {
       "studio": "ZenDen",
+      "name": "New Year Manifestation Sound Bath | Red Light",
+      "booking_start_date": "2026-12-18 19:00",
+      "location": "Vancouver",
+      "start_date": "2027-01-01",
+      "start_time": "19:00",
+      "available_spot_count": 12,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
       "name": "New Year Manifestation Cosmic Gong Bath | Warm",
       "booking_start_date": "2026-12-18 20:15",
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "20:15",
-      "available_spot_count": 2,
-      "capacity": 38
+      "available_spot_count": 0,
+      "capacity": 40
     },
     {
       "studio": "ZenDen",
@@ -1004,6 +1024,36 @@
       "start_time": "14:00",
       "available_spot_count": 28,
       "capacity": 40
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Pilates Sculpt | Hot x Insaltd",
+      "booking_start_date": "2026-12-21 17:15",
+      "location": "Vancouver",
+      "start_date": "2027-01-04",
+      "start_time": "17:15",
+      "available_spot_count": 33,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Pilates Sculpt | Red Light x Insaltd",
+      "booking_start_date": "2026-12-21 17:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-04",
+      "start_time": "17:30",
+      "available_spot_count": 18,
+      "capacity": 26
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Pilates Sculpt | Hot - Arms + Abs x Insaltd",
+      "booking_start_date": "2026-12-21 18:40",
+      "location": "Vancouver",
+      "start_date": "2027-01-04",
+      "start_time": "18:40",
+      "available_spot_count": 36,
+      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -1296,6 +1346,26 @@
       "capacity": 38
     },
     {
+      "studio": "ZenDen",
+      "name": "Flow State + Sound Bath | Warm - Happy Hour",
+      "booking_start_date": "2027-01-31 10:45",
+      "location": "Vancouver",
+      "start_date": "2027-02-14",
+      "start_time": "10:45",
+      "available_spot_count": 38,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
+      "name": "The Living Temple For Women - The Workshop Series",
+      "booking_start_date": "2026-12-16 14:00",
+      "location": "Vancouver",
+      "start_date": "2027-02-14",
+      "start_time": "14:00",
+      "available_spot_count": 26,
+      "capacity": 26
+    },
+    {
       "studio": "Ritual",
       "name": "Mini Retreat | Self Lymphatic Massage + Sound",
       "booking_start_date": "2026-10-12 14:00",
@@ -1367,16 +1437,6 @@
     },
     {
       "studio": "Turf",
-      "name": "meta + Mat Werk 45 min: NYE PRE PARTY \ud83c\udf7e",
-      "booking_start_date": "2026-12-24 16:00",
-      "location": "KITS - Vancouver",
-      "start_date": "2026-12-31",
-      "start_time": "16:00",
-      "available_spot_count": 11,
-      "capacity": 32
-    },
-    {
-      "studio": "Turf",
       "name": "MRC X TurF RUN CLUB (no sign up required)",
       "booking_start_date": "2026-12-02 09:30",
       "location": "KITS - Vancouver",
@@ -1392,7 +1452,7 @@
       "location": "KITS - Vancouver",
       "start_date": "2027-01-01",
       "start_time": "09:30",
-      "available_spot_count": 2,
+      "available_spot_count": 5,
       "capacity": 32
     },
     {
@@ -1612,7 +1672,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "10:40",
-      "available_spot_count": 15,
+      "available_spot_count": 12,
       "capacity": 35
     },
     {
@@ -1632,7 +1692,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 25,
+      "available_spot_count": 24,
       "capacity": 50
     },
     {
@@ -1692,7 +1752,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-05",
       "start_time": "12:30",
-      "available_spot_count": 30,
+      "available_spot_count": 29,
       "capacity": 36
     },
     {
@@ -1722,7 +1782,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-07",
       "start_time": "17:30",
-      "available_spot_count": 29,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
@@ -1742,7 +1802,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-08",
       "start_time": "12:30",
-      "available_spot_count": 49,
+      "available_spot_count": 48,
       "capacity": 50
     },
     {
@@ -1752,7 +1812,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-08",
       "start_time": "16:20",
-      "available_spot_count": 49,
+      "available_spot_count": 45,
       "capacity": 50
     },
     {
@@ -1762,7 +1822,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-08",
       "start_time": "18:40",
-      "available_spot_count": 42,
+      "available_spot_count": 40,
       "capacity": 50
     },
     {
@@ -1772,7 +1832,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-09",
       "start_time": "08:20",
-      "available_spot_count": 50,
+      "available_spot_count": 49,
       "capacity": 50
     },
     {
