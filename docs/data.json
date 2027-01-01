@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T10:42:20.389477-07:00",
+  "last_updated": "2027-01-01T15:52:52.918259-07:00",
   "alo": [
     {
       "studio": "Alo",
@@ -8,8 +8,8 @@
       "location": "Toronto",
       "start_date": "2027-01-16",
       "start_time": "06:30",
-      "available_spot_count": 276,
-      "capacity": 24
+      "available_spot_count": 275,
+      "capacity": 25
     },
     {
       "studio": "Alo",
@@ -112,7 +112,7 @@
       "location": "Gastown",
       "start_date": "2027-01-19",
       "start_time": "16:15",
-      "available_spot_count": 13,
+      "available_spot_count": 12,
       "capacity": 15
     },
     {
@@ -142,38 +142,8 @@
       "location": "Kingsway",
       "start_date": "2027-01-08",
       "start_time": "10:00",
-      "available_spot_count": 34,
+      "available_spot_count": 32,
       "capacity": 45
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "New Instructor Class",
-      "booking_start_date": "2026-12-25 11:00",
-      "location": "Kerrisdale",
-      "start_date": "2027-01-01",
-      "start_time": "11:00",
-      "available_spot_count": 10,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-25 12:00",
-      "location": "Fairview",
-      "start_date": "2027-01-01",
-      "start_time": "12:00",
-      "available_spot_count": 9,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree Studio",
-      "name": "Daytime Perk Full Body",
-      "booking_start_date": "2026-12-25 13:00",
-      "location": "Fairview",
-      "start_date": "2027-01-01",
-      "start_time": "13:00",
-      "available_spot_count": 10,
-      "capacity": 12
     },
     {
       "studio": "Lagree Studio",
@@ -192,7 +162,7 @@
       "location": "Kerrisdale",
       "start_date": "2027-01-03",
       "start_time": "10:00",
-      "available_spot_count": 11,
+      "available_spot_count": 12,
       "capacity": 12
     },
     {
@@ -877,26 +847,6 @@
     },
     {
       "studio": "Lagree X",
-      "name": "FIRST SHAKE OF 2027 \ud83e\udd42 x Arbonne \ud83d\udc9a",
-      "booking_start_date": "2026-12-25 11:00",
-      "location": "Vancouver",
-      "start_date": "2027-01-01",
-      "start_time": "11:00",
-      "available_spot_count": 0,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree X",
-      "name": "FIRST SHAKE OF 2027 \ud83e\udd42 x Arbonne \ud83d\udc9a",
-      "booking_start_date": "2026-12-25 12:00",
-      "location": "Vancouver",
-      "start_date": "2027-01-01",
-      "start_time": "12:00",
-      "available_spot_count": 1,
-      "capacity": 12
-    },
-    {
-      "studio": "Lagree X",
       "name": "Calvin Harris Hits \ud83d\udd25",
       "booking_start_date": "2027-01-11 06:30",
       "location": "Vancouver",
@@ -977,12 +927,22 @@
     },
     {
       "studio": "ZenDen",
+      "name": "New Year Yin, Restorative w/ Aromatherapy | Warm",
+      "booking_start_date": "2026-12-18 18:45",
+      "location": "Vancouver",
+      "start_date": "2027-01-01",
+      "start_time": "18:45",
+      "available_spot_count": 27,
+      "capacity": 38
+    },
+    {
+      "studio": "ZenDen",
       "name": "New Year Manifestation Sound Bath | Red Light",
       "booking_start_date": "2026-12-18 19:00",
       "location": "Vancouver",
       "start_date": "2027-01-01",
       "start_time": "19:00",
-      "available_spot_count": 7,
+      "available_spot_count": 0,
       "capacity": 26
     },
     {
@@ -994,6 +954,16 @@
       "start_time": "20:15",
       "available_spot_count": 0,
       "capacity": 40
+    },
+    {
+      "studio": "ZenDen",
+      "name": "Power Yoga + New Year Meditation | Hot",
+      "booking_start_date": "2026-12-19 12:30",
+      "location": "Vancouver",
+      "start_date": "2027-01-02",
+      "start_time": "12:30",
+      "available_spot_count": 36,
+      "capacity": 38
     },
     {
       "studio": "ZenDen",
@@ -1032,7 +1002,7 @@
       "location": "Vancouver",
       "start_date": "2027-01-04",
       "start_time": "18:40",
-      "available_spot_count": 34,
+      "available_spot_count": 33,
       "capacity": 38
     },
     {
@@ -1346,6 +1316,626 @@
       "capacity": 26
     },
     {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-19 08:15",
+      "location": "Railway",
+      "start_date": "2027-01-02",
+      "start_time": "08:15",
+      "available_spot_count": 8,
+      "capacity": 10
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-20 10:45",
+      "location": "Railway",
+      "start_date": "2027-01-03",
+      "start_time": "10:45",
+      "available_spot_count": 6,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-21 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-04",
+      "start_time": "17:30",
+      "available_spot_count": 5,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-22 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-05",
+      "start_time": "07:30",
+      "available_spot_count": 6,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2026-12-22 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-05",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2026-12-23 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-06",
+      "start_time": "16:15",
+      "available_spot_count": 8,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-23 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-06",
+      "start_time": "17:30",
+      "available_spot_count": 0,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-24 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-07",
+      "start_time": "07:30",
+      "available_spot_count": 6,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2026-12-24 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-07",
+      "start_time": "12:00",
+      "available_spot_count": 8,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2026-12-25 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-08",
+      "start_time": "07:30",
+      "available_spot_count": 7,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-26 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-09",
+      "start_time": "12:00",
+      "available_spot_count": 8,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-27 10:45",
+      "location": "Railway",
+      "start_date": "2027-01-10",
+      "start_time": "10:45",
+      "available_spot_count": 7,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-28 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-11",
+      "start_time": "17:30",
+      "available_spot_count": 4,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-29 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-12",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2026-12-29 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-12",
+      "start_time": "16:15",
+      "available_spot_count": 8,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2026-12-30 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-13",
+      "start_time": "16:15",
+      "available_spot_count": 8,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-30 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-13",
+      "start_time": "17:30",
+      "available_spot_count": 5,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2026-12-31 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-14",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2026-12-31 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-14",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2027-01-01 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-15",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-02 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-16",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-03 10:45",
+      "location": "Railway",
+      "start_date": "2027-01-17",
+      "start_time": "10:45",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-04 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-18",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-05 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-19",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2027-01-05 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-19",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2027-01-06 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-20",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-06 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-20",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-07 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-21",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2027-01-07 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-21",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2027-01-08 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-22",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-09 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-23",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-10 10:45",
+      "location": "Railway",
+      "start_date": "2027-01-24",
+      "start_time": "10:45",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-11 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-25",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-12 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-26",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2027-01-12 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-26",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2027-01-13 16:15",
+      "location": "Railway",
+      "start_date": "2027-01-27",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-13 17:30",
+      "location": "Railway",
+      "start_date": "2027-01-27",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-14 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-28",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2027-01-14 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-28",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2027-01-15 07:30",
+      "location": "Railway",
+      "start_date": "2027-01-29",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-16 12:00",
+      "location": "Railway",
+      "start_date": "2027-01-30",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-17 10:45",
+      "location": "Railway",
+      "start_date": "2027-01-31",
+      "start_time": "10:45",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-18 17:30",
+      "location": "Railway",
+      "start_date": "2027-02-01",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-19 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-02",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2027-01-19 16:15",
+      "location": "Railway",
+      "start_date": "2027-02-02",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2027-01-20 16:15",
+      "location": "Railway",
+      "start_date": "2027-02-03",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-20 17:30",
+      "location": "Railway",
+      "start_date": "2027-02-03",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-21 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-04",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2027-01-21 12:00",
+      "location": "Railway",
+      "start_date": "2027-02-04",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2027-01-22 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-05",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-23 12:00",
+      "location": "Railway",
+      "start_date": "2027-02-06",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-24 10:45",
+      "location": "Railway",
+      "start_date": "2027-02-07",
+      "start_time": "10:45",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-25 17:30",
+      "location": "Railway",
+      "start_date": "2027-02-08",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-26 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-09",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour 55 mins",
+      "booking_start_date": "2027-01-26 16:15",
+      "location": "Railway",
+      "start_date": "2027-02-09",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance Happy Hour 55 mins",
+      "booking_start_date": "2027-01-27 16:15",
+      "location": "Railway",
+      "start_date": "2027-02-10",
+      "start_time": "16:15",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-27 17:30",
+      "location": "Railway",
+      "start_date": "2027-02-10",
+      "start_time": "17:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-28 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-11",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build Happy Hour",
+      "booking_start_date": "2027-01-28 12:00",
+      "location": "Railway",
+      "start_date": "2027-02-11",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Advance",
+      "booking_start_date": "2027-01-29 07:30",
+      "location": "Railway",
+      "start_date": "2027-02-12",
+      "start_time": "07:30",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-30 12:00",
+      "location": "Railway",
+      "start_date": "2027-02-13",
+      "start_time": "12:00",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
+      "studio": "All Method Studio",
+      "name": "ALL Reformer - Build",
+      "booking_start_date": "2027-01-31 10:45",
+      "location": "Railway",
+      "start_date": "2027-02-14",
+      "start_time": "10:45",
+      "available_spot_count": 9,
+      "capacity": 9
+    },
+    {
       "studio": "Ritual",
       "name": "Mini Retreat | Self Lymphatic Massage + Sound",
       "booking_start_date": "2026-10-12 14:00",
@@ -1462,7 +2052,7 @@
       "location": "Main Street",
       "start_date": "2027-01-09",
       "start_time": "12:30",
-      "available_spot_count": 32,
+      "available_spot_count": 31,
       "capacity": 32
     },
     {
@@ -1622,7 +2212,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-02",
       "start_time": "08:20",
-      "available_spot_count": 15,
+      "available_spot_count": 12,
       "capacity": 35
     },
     {
@@ -1632,7 +2222,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-02",
       "start_time": "09:30",
-      "available_spot_count": 0,
+      "available_spot_count": 1,
       "capacity": 49
     },
     {
@@ -1672,7 +2262,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-03",
       "start_time": "09:30",
-      "available_spot_count": 12,
+      "available_spot_count": 9,
       "capacity": 35
     },
     {
@@ -1682,7 +2272,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-04",
       "start_time": "16:20",
-      "available_spot_count": 22,
+      "available_spot_count": 21,
       "capacity": 36
     },
     {
@@ -1732,7 +2322,7 @@
       "location": "DOWNTOWN VANCOUVER",
       "start_date": "2027-01-07",
       "start_time": "09:45",
-      "available_spot_count": 33,
+      "available_spot_count": 32,
       "capacity": 36
     },
     {
@@ -1772,7 +2362,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-08",
       "start_time": "12:30",
-      "available_spot_count": 47,
+      "available_spot_count": 45,
       "capacity": 50
     },
     {
@@ -1792,7 +2382,7 @@
       "location": "MOUNT PLEASANT",
       "start_date": "2027-01-08",
       "start_time": "18:40",
-      "available_spot_count": 37,
+      "available_spot_count": 28,
       "capacity": 50
     },
     {
@@ -1802,7 +2392,7 @@
       "location": "BRENTWOOD",
       "start_date": "2027-01-09",
       "start_time": "08:20",
-      "available_spot_count": 49,
+      "available_spot_count": 44,
       "capacity": 50
     },
     {
